@@ -1,6 +1,6 @@
 ---
 title: "Work: AI agents, ZeeSpire and open source — Gabriel Voicu"
-description: "Enterprise AI agents and application security, my company ZeeSpire, and open source: Specmint, Kluris, ConsensFlow, providers.dev, Provimux, pi-cache-keeper."
+description: "Enterprise AI agents, application security, ZeeSpire, and open source: Specmint, Kluris, ConsensFlow, providers.dev, Provimux, pi-provimux, pi-cache-keeper."
 canonical: https://ngvoicu.dev/work/
 author: Gabriel Voicu
 ---
@@ -128,6 +128,7 @@ A senior colleague, about the library a colleague and I rewrote
 **My part.** I give them myself, on-site or remotely, and I can join a team and set it up in its own repositories.
 
 - [Consulting](https://ngvoicu.dev/consulting/)
+- [LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit)
 - [The AI-native guide](https://ngvoicu.dev/becoming-an-ai-native-company/)
 
 ## Open source
@@ -218,23 +219,25 @@ curl -fsSL https://kluris.ngvoicu.dev/install.sh | sh
 
 ### The providers.dev family
 
-A second family, since November 2026, under its own name: the models behind the agents, as each provider and access method really exposes them, and tools to use them well.
+A second family, since November 2026, under its own name: the models behind the agents, as each provider and access method really exposes them, and tools to use them well. I use them to cut what teams pay for their models: [the LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit).
 
 #### providers.dev
 
 ![A ledger of model cards fed by four windows; a robot times an hourglass with a stopwatch, and a person with a magnifying glass looks at two pinned notes with a small warning sign between them](https://ngvoicu.dev/images/work/providers-dev-800.webp)
 
-**What it is.** The real context window, maximum output, price and cache lifetime of a model for the way you actually reach it: an API key, a reseller or a subscription login such as Claude Code, Devin or Google Antigravity. Your tools size their conversations and their compaction from these numbers: with too small a window they compact too early, and without the cache’s real lifetime they can’t keep it warm or compact before it goes cold. Each quantity has one value, measured where it can be measured, with every source’s own figure beside it and a warning where they disagree. Every model, provider and entry has its own page, and Provimux and pi-cache-keeper read the same data.
+**What it is.** The real context window, maximum output, price and cache lifetime of a model for the way you actually reach it: an API key, a reseller or a subscription login such as Claude Code, Devin or Google Antigravity. Your tools size their conversations and their compaction from these numbers: with too small a window they compact too early, and without the cache’s real lifetime they can’t keep it warm or compact before it goes cold. Each quantity has one value, measured where it can be measured, with every source’s own figure beside it and a warning where they disagree. A price is the list price in effect when the data was published. Every model, provider and entry has its own page, and Provimux and pi-cache-keeper read the same data.
 
 **My part.** I built it, and groundtruth, the tool that does its measuring:
 
 - The subscription logins and other providers the imported catalogue doesn’t list, and corrections to single fields, each with its reason and its source. A release date only from the lab’s own sources.
 - The rule that gives each quantity one safe value (input window, maximum output, the short and the long cache lifetime, price): measurements first, then the corrections, every source kept beside it.
-- groundtruth, which measures how long prompt caches really live and how large the limits really are, per endpoint, model and route. A subscription login is measured first through the vendor’s own client (Claude Code, Codex CLI, Devin CLI, Muse Code), driven as its user drives it.
+- groundtruth, which measures how long prompt caches really live and how large the limits really are, per endpoint, model and route. A subscription login is measured first through the vendor’s own client (Claude Code, Codex CLI, Devin CLI, Muse Code), driven as its user drives it, and a gateway as a coding agent meets it: Pi through Provimux, with the account that answered each request. Each measurement names the client that sent it, and each cache evaluation counts by groundtruth’s published counting rules.
 - Each provider’s model list as the vendor itself gives it to a signed-in account, read every day.
-- The site and the API: a page for every model, provider and entry, and a read-only JSON API with no key, one contract every object keeps, an OpenAPI document and versions.
+- Prices: list prices only, each the one in effect when the data was published, with the dated changes that come next. A subscription entry shows the API list price of the same model.
+- The site and the API: a page for every model, provider and entry, and a read-only JSON API with no key, one contract every object keeps, an OpenAPI document and versions. `/api/v1/pi-providers` says which providers.dev provider each of Pi’s providers is, with an API key and with a login.
+- Team vs Solo, its benchmark of coding models: the same written request goes to one model alone and to a chief model with workers; hidden checks score what each built, with each run’s price at list prices and its time.
 
-**Stack:** TypeScript and Astro on Cloudflare Workers. groundtruth is TypeScript on Node, with no runtime dependencies, and Python to drive the vendors’ clients.
+**Stack:** TypeScript and Astro on Cloudflare Workers, the pages built at deploy. groundtruth is TypeScript on Node, with no runtime dependencies, and Python to drive the vendors’ clients.
 
 **Try the API:**
 
@@ -244,6 +247,7 @@ curl https://providers.dev/api/v1/models/anthropic/claude-opus-5-5
 
 - [providers.dev](https://providers.dev)
 - [The API](https://providers.dev/docs/api/)
+- [Team vs Solo](https://teamvssolo.providers.dev)
 - [Source on GitHub](https://github.com/ngvoicu/providers.dev)
 - [groundtruth on GitHub](https://github.com/ngvoicu/groundtruth)
 
@@ -251,18 +255,20 @@ curl https://providers.dev/api/v1/models/anthropic/claude-opus-5-5
 
 ![Three robot terminals and a person at a laptop, each holding the same small golden key, send lines into one stone archway with a key in its lock; lines run on to six windows holding keys and badges, and a small tag flies back from the second](https://ngvoicu.dev/images/work/provimux-800.webp)
 
-**What it is.** Every AI account you pay for, behind one key. Provimux is a self-hosted AI gateway: your subscriptions and API keys behind one OpenAI-, Claude- and Gemini-compatible endpoint, for you or your whole team, each person with a client key of their own. The accounts behind a model are tried in the order you set, under names of your own. It keeps the prompt cache in use, so you pay for a prompt once and read it after that, and its Savings page shows what prompt caching was worth. It shows which accounts serve each model, which one answered and why a route is paused. On a team, the accounts behind it are API keys and cloud accounts: a subscription login is for your own use, where its provider allows it.
+**What it is.** One key for every AI account. Provimux is a self-hosted AI gateway: one endpoint that speaks the OpenAI, Claude and Gemini formats for your AI API keys (Anthropic, OpenAI, Gemini, Vertex, xAI and Meta keys, OpenRouter and any OpenAI-compatible service), for you or your whole team, each person with a client key of their own. Several keys can serve one name, tried in the order you set, so a rate-limited key hands the request to the next. It keeps the prompt cache in use, so you pay for a prompt once and read it after that; it names the account that answered, and its Savings page estimates cost by model and client key and shows what prompt caching was worth. It can also use a subscription login you own, for your own use, where its provider allows it.
 
 **My part.** I build it, as my distribution of [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI):
 
 - Pools: one name of your own on every account that can serve a model, made in one save, and the switch “Serve only my names”, which serves only the names you chose.
-- The console’s own pages: Accounts (every subscription and key, and whether it works now), Models (every name, the accounts behind it in the order they are tried, their cooldowns) and Savings (what prompt caching was worth, and use by the name a tool sent).
-- Who answered: every response names its account (a login or an API key, the provider and host), and the model list names the accounts behind each model, in the order they are tried.
+- The console’s own pages: Accounts (every API key and login, and whether it works now), Models (every name, the accounts behind it in the order they are tried, their cooldowns), Savings (cost estimates by provider, model and client key, and what prompt caching was worth) and Restarts (what a stop or an upgrade does to the answers in flight).
+- Who answered: every response names its account (an API key or a login, the provider and host) and, where Provimux can map the request it sent, the providers.dev entry of the model that answered. The model list names the accounts behind each model, in the order they are tried, and with `?include=figures` gives tools the published prices and cache lifetimes of what answered.
+- Fallbacks that come back: an overloaded Anthropic or OpenAI key gets one more try before the request moves down your list, and a conversation that fell back returns to its first account by itself, after a time you set on the console’s Routing page.
+- Restarts: a stop, a restart or an upgrade lets the answers in flight finish and, with session affinity on, conversations go back to the account whose cache holds them.
 - The right limits: models you declare under an API key report their real context window and output limit, and a name that several accounts serve reports the smallest of their limits.
-- Live model lists: Claude, Codex, Meta and Devin logins and your API keys serve what their own accounts list, kept up to date by themselves, so retired models go and new ones appear the day they are listed.
+- Live model lists: your API keys and the Claude, Codex, Meta and Devin logins serve what their own accounts list, kept up to date by themselves, so retired models go and new ones appear the day they are listed.
 - The prompt cache kept in use: on OpenRouter, cache markers and one upstream per conversation, with each model’s real limits and reasoning levels; on OpenAI keys, the caller’s longer cache lifetime; on a Codex WebSocket, no double bill for a replay.
 - Devin: each model’s real output limit, and a quota pause on the one model that ran out, not on the whole login.
-- pi-provimux, its Pi extension: each model in Pi’s `/model` says which accounts serve it, other extensions learn which one answered, and Claude models go in Claude’s own format, which brings Anthropic’s 1-hour cache.
+- pi-provimux, its Pi extension, which brings your API keys into Pi through Provimux or CLIProxyAPI: each model in Pi’s `/model` says which accounts serve it, the footer names the service that answered, and pi-cache-keeper gets the published prices and cache lifetimes of what answered. `/provimux-route` shows which account a conversation is on and moves it back to a free first route. Claude models go in Claude’s own format, which brings Anthropic’s 1-hour cache.
 
 **Stack:** Go, with a React and TypeScript console. Runs on macOS, Linux, Windows and FreeBSD, and in Docker.
 
@@ -288,21 +294,22 @@ brew services start provimux
 - [Source on GitHub](https://github.com/ngvoicu/provimux)
 - [The console, provimux-ui](https://github.com/ngvoicu/provimux-ui)
 - [pi-provimux](https://github.com/ngvoicu/pi-provimux)
+- [pi-provimux on npm](https://www.npmjs.com/package/pi-provimux)
 
 #### pi-cache-keeper
 
 ![A long scroll from a robot’s terminal runs through a warm, glowing jar of rolled pages, and robot hands fold its end into one short card; an hourglass runs low, a small robot tends the flame under the jar, and a person walks off with a coffee mug](https://ngvoicu.dev/images/work/pi-cache-keeper-800.webp)
 
-**What it is.** A Pi extension that makes a long session cost less. Pi compacts at its last 16k tokens, at full price, and a break lets the prompt cache expire, so your next message pays to write the whole session again. pi-cache-keeper compacts at the right moment instead: from the cache the session already built, which the provider reads at about a tenth of the input price, when the context gets full (on a 984k-token Opus session, about $0.45 instead of $4.20) and just before the cache expires when you step away; and with a cheaper model you pick when the cache is already cold. It can keep the cache warm through a break, and stops once that has cost as much as one cache miss. The summary is written from the full tool output, not 2,000-character excerpts, and the footer shows how long the cache stays warm and the price. What Pi doesn’t know about a model, it fills in from providers.dev.
+**What it is.** Summarize long Pi chats for less. When a Pi chat gets long, Pi replaces older messages with a summary, written at the full input price. pi-cache-keeper writes that summary from the cache the session already built, which the provider reads at its cache-read price: when the context gets full, and just before the cache expires when you step away, so your next message carries the summary instead of paying to write the whole session again. In Nico Bailon’s replay of a 667k-token session with pi-cached-compaction, whose method it keeps, 99% of the prompt came from the cache: $0.19 at API rates, against about $1.40 estimated for Pi’s own summary. Two extras stay off until you turn them on: keeping the cache warm through a break, and a model you pick to write the summary when the cache is cold. The summarizer gets the tool output the model saw, past Pi’s usual 2,000-character cut (through pi-claude-bridge, a tool result over about 50 KB is a 2 KB preview), and the footer shows how long the cache stays warm and the price. What Pi doesn’t know about a model, it fills in from providers.dev.
 
 **My part.** It grew from Nico Bailon’s [pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction). I added:
 
 - Compacting early, when the context is full: at 90% of the window or a token cap you set, while a summary still fits. Pi waits for its last 16k tokens, too little room for a summary on a big model, so its own compaction runs at full price.
-- A fallback model: when the cache is cold, the summary would cost your session model’s full input price, so a model you pick (a cheaper one, or one on a login with quota to spare) writes it instead, and the session goes on with its own model. It steps in too when your model refuses the summary or can no longer hold the conversation.
-- Keeping the cache warm through a break, so your next message reads the session instead of paying to write it again: for as long as you choose, until refreshing has cost as much as one cache miss; `/cache-keeper-stop` stops it in every window at once.
-- The footer: the countdown and what it means for cost, the cache lifetimes and the tier in use, what the last request asked for, the price, whether a subscription or an API key answered, and what went wrong, fitted to the terminal’s width.
-- Model data from providers.dev: one safe value for each model’s input window, output limit, cache lifetimes and prices, measured values first.
-- `/cache-keeper-settings`: a menu for every setting, and settings per session over the defaults.
+- A fallback model, off by default: when the cache is cold, the summary would cost your session model’s full input price, so a model you pick (a cheaper one, or one on a login with quota to spare) writes it instead, and the session goes on with its own model. It steps in too when your model refuses the summary or can no longer hold the conversation.
+- Keeping the cache warm through a break, off by default, so your next message reads the session instead of paying to write it again: for as long as you choose, within a budget of about one cache miss. `/cache-keeper-stop` stops new refreshes in every window, and `/cache-keeper-warm` lets it warm a model again after two refreshes in a row missed the cache.
+- The footer: the countdown and what it means for cost, the cache lifetimes and the tier in use, what the last request asked for, the price, whether a subscription or an API key answered, and what went wrong, fitted to the terminal’s width. Through Provimux or CLIProxyAPI, it says what really answered, with its price and cache lifetimes.
+- Model data from providers.dev: cache lifetimes, input limits and prices, looked up at the providers.dev provider that each of Pi’s providers is, for 41 of Pi’s 42 API-key providers and 6 of its 7 subscription logins.
+- `/cache-keeper-settings`: a menu for the eight settings, and settings per session over the defaults.
 
 **Stack:** TypeScript, as a Pi extension, with no runtime dependencies. Needs Pi 1.6.0 or newer.
 
@@ -314,6 +321,8 @@ pi install npm:pi-cache-keeper
 
 - [pi-cache-keeper.providers.dev](https://pi-cache-keeper.providers.dev)
 - [Source on GitHub](https://github.com/ngvoicu/pi-cache-keeper)
+- [On npm](https://www.npmjs.com/package/pi-cache-keeper)
+- [Changelog](https://github.com/ngvoicu/pi-cache-keeper/blob/main/CHANGELOG.md)
 
 ### Pools for CLIProxyAPI
 

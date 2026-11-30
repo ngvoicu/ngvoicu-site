@@ -79,7 +79,7 @@ Education: bachelor’s degree in computer and information science. Certificatio
 
 ![Gabriel pairing with a younger colleague at one laptop, pointing at the screen while the colleague types, with a mug and a stack of notes beside them](https://ngvoicu.dev/images/about/mentoring-800.webp)
 
-I taught Java in a classroom in 2020, mostly through live coding, so students learned by doing. I’ve recorded screencasts since 2016 and written articles since 2019, and these days I run workshops on working with AI agents.
+I taught Java in a classroom in 2020, mostly through live coding, so students learned by doing. I’ve recorded screencasts since 2016 and written articles since 2019, and these days I run workshops on working with AI agents and audit what teams pay for their models.
 
 At work, I like being someone colleagues can come to when they’re stuck.
 
@@ -137,7 +137,7 @@ From references and recognition notes written by people I’ve worked with.
 
 **AI**
 
-multi-agent systems, MCP, retrieval-augmented generation, Google Agent Development Kit, Qdrant, agent evaluation, spec-driven development
+multi-agent systems, MCP, retrieval-augmented generation, Google Agent Development Kit, Qdrant, agent evaluation, spec-driven development, LLM cost: prompt caching, compaction, model routing
 
 **Security and identity**
 

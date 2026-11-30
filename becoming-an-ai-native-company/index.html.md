@@ -4,14 +4,14 @@ description: "How an engineering team goes from using AI on the side to building
 canonical: https://ngvoicu.dev/becoming-an-ai-native-company/
 author: Gabriel Voicu
 published: 2026-07-04
-updated: 2026-11-26
+updated: 2026-11-30
 ---
 
 # Becoming an AI Native Company
 
 A practitioner’s guide, from my workshop
 
-By Gabriel Voicu, published 4 July 2026, updated 26 November 2026
+By Gabriel Voicu, published 4 July 2026, updated 30 November 2026
 
 Most companies use AI on the side. Someone opens a chatbot, pastes in a question and copies the answer back into their real work. That helps, but the work itself stays the same.
 
@@ -110,17 +110,17 @@ The full loop, with both review gates in place. One model writes the spec with y
 2. Create\
    Branch Human
 
-3. Write Spec research, interview one LLM, e.g. Claude Opus Author LLM + Human
+3. Write Spec research, interview one LLM, e.g. Claude Opus 5.5 Author LLM + Human
 
    [Kluris memory brain](https://kluris.ngvoicu.dev) [Specmint spec engine](https://specmint.ngvoicu.dev)
 
 4. Review Spec 1–4 fresh LLM sessions Adversarial review
 
    [ConsensFlow](https://consensflow.ngvoicu.dev)
-   - GPT 5.5
-   - DeepSeek 4.3 Pro
-   - Claude Fable
-   - Claude Opus
+   - GPT-6.2 Sol
+   - DeepSeek V4 Pro
+   - Claude Fable 5.2
+   - Claude Opus 5.5
 
 5. Implement\
    \+ Tests accepted feedback Author LLM
@@ -132,10 +132,10 @@ The full loop, with both review gates in place. One model writes the spec with y
    Implementation 1–4 fresh LLM sessions Adversarial review
 
    [ConsensFlow](https://consensflow.ngvoicu.dev)
-   - GPT 5.5
-   - DeepSeek 4.3 Pro
-   - Claude Fable
-   - Claude Opus
+   - GPT-6.2 Sol
+   - DeepSeek V4 Pro
+   - Claude Fable 5.2
+   - Claude Opus 5.5
 
 8. Run Tests\
    CI / CD CI/CD

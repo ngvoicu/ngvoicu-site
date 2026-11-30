@@ -8,9 +8,10 @@ Contact: office@ngvoicu.dev
 
 ## Main pages
 
-- [Home](https://ngvoicu.dev/index.html.md): Gabriel Voicu, software engineer: AI agents for large systems, AI-native consulting and open-source tools for coding agents: ConsensFlow, Kluris and Specmint.
-- [Work](https://ngvoicu.dev/work/index.html.md): Enterprise AI agents and application security, my company ZeeSpire, and open source: Specmint, Kluris, ConsensFlow, providers.dev, Provimux, pi-cache-keeper.
-- [Consulting](https://ngvoicu.dev/consulting/index.html.md): I help engineering teams build software with coding agents: talks, workshops, hands-on training and setting up AI-native workflows in your repositories.
+- [Home](https://ngvoicu.dev/index.html.md): Gabriel Voicu, software engineer: AI agents for large systems, AI-native consulting, LLM cost audits and open source: ConsensFlow, providers.dev, Provimux.
+- [Work](https://ngvoicu.dev/work/index.html.md): Enterprise AI agents, application security, ZeeSpire, and open source: Specmint, Kluris, ConsensFlow, providers.dev, Provimux, pi-provimux, pi-cache-keeper.
+- [Consulting](https://ngvoicu.dev/consulting/index.html.md): I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your model bill: €1,000, fixed.
+- [Audit de cost LLM](https://ngvoicu.dev/ro/audit-cost-llm/index.html.md): Audit de cost LLM pentru echipe care folosesc agenți de programare sau API-uri LLM: tokeni, cache de prompturi, compactare, modele și rute. 1.000 €, preț fix.
 - [About](https://ngvoicu.dev/about/index.html.md): Gabriel Voicu, software engineer: from web design to Java, application security and AI agents. My timeline, teaching, what colleagues say and my skills.
 - [Writing](https://ngvoicu.dev/articles/index.html.md): Articles by Gabriel Voicu since 2019: a field guide to Rust for Java developers, building software with AI agents, and a Java and Spring archive.
 - [Videos](https://ngvoicu.dev/videos/index.html.md): Short videos of Specmint and Kluris recorded from real runs, the earlier plugin version of ConsensFlow kept as history, and Java screencasts from 2016 to 2022.
@@ -21,8 +22,10 @@ Contact: office@ngvoicu.dev
 - [Kluris](https://kluris.ngvoicu.dev/): Shared, human-curated, git-backed knowledge brains for AI agents, kept in sync across a team.
 - [Specmint](https://specmint.ngvoicu.dev/): Spec-driven development for AI coding agents: durable, resumable specs for Claude Code, Cursor, Codex and Gemini CLI.
 - [providers.dev](https://providers.dev/): Context, output, pricing and prompt caching by model, provider and access method.
+- [Team vs Solo](https://teamvssolo.providers.dev/): A benchmark of coding models by providers.dev: the same written request goes to one model alone and to a chief model with workers.
 - [Provimux](https://provimux.providers.dev/): A self-hosted AI gateway: one OpenAI-, Claude- and Gemini-compatible endpoint for your API keys and accounts.
-- [pi-cache-keeper](https://pi-cache-keeper.providers.dev/): A Pi extension that makes the prompt cache pay off.
+- [pi-provimux](https://github.com/ngvoicu/pi-provimux): Use your AI API keys in Pi through Provimux or CLIProxyAPI.
+- [pi-cache-keeper](https://pi-cache-keeper.providers.dev/): Summarize long Pi chats for less.
 - [GitHub: ngvoicu](https://github.com/ngvoicu): The repositories.
 
 ## Guides

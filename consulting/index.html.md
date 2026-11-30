@@ -34,7 +34,7 @@ For teams that use coding agents or LLM APIs. I read your usage and your configu
 
 Price: €1,000 fixed price
 
-[Email me about an audit](mailto:office@ngvoicu.dev?subject=LLM%20cost%20audit) [În română](https://ngvoicu.dev/ro/audit-cost-llm/)
+[Email me about an audit](mailto:office@ngvoicu.dev?subject=LLM%20cost%20audit)
 
 ### What the audit rests on
 

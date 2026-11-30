@@ -1,6 +1,6 @@
 # ngvoicu-site
 
-Personal site for **ngvoicu.dev**: Gabriel Voicu, software engineer. The home page, his work, consulting (with the LLM cost audit, which also has a page in Romanian), an About page,
+Personal site for **ngvoicu.dev**: Gabriel Voicu, software engineer. The home page, his work, consulting (with the LLM cost audit), an About page,
 the writing (articles, the Rust guide and the guide *Becoming an AI Native Company*) and the videos (an index, and a page for each video).
 
 Static, hand-written HTML with inline CSS and a little vanilla JavaScript, no build step,
@@ -15,7 +15,6 @@ the page by `scripts/markdown.py` (run by hand, its output committed: see SEO).
 | `/` | Home, in this order: the intro (the lead and his watercolour portrait, with the shore band along the bottom); Work (Enterprise work, his own company and Open source, in three columns; Open source lists his three tools, then the providers.dev family as a list of its own under its name, its three tools and its benchmark, Team vs Solo: six tools and the benchmark, what he offers today, so the deprecated Pools for CLIProxyAPI is not in it); what colleagues say (three quotes); Consulting (the text beside the workshop painting, a sentence on the LLM cost audit linking `/consulting/#llm-cost-audit`, and a button to `/consulting/`); Writing (the six newest pieces, newest first, in one dated list: a date column, one title link per row, a quiet note after a title whose subject has moved on, such as "deprecated, now part of Provimux", then an "All articles" link); Videos (built the same way: the three videos, newest first, each linking to its own page under `/videos/`, then an "All videos" link) |
 | `/work/` | Work: Enterprise work (AI agents and application security, five items and "Earlier work"), ZeeSpire (Atlas, Burn The Burnout, InYourMind, and the talks and consulting), and the six open-source tools: Specmint, Kluris and ConsensFlow, then "The providers.dev family" (providers.dev, Provimux, pi-cache-keeper, and last its benchmark, Team vs Solo, beside the six as his open work: he builds the tests and publishes the method and the results; it has no public repository, so its item links its site only, and says only what that site says) with a heading and an intro of its own; last, behind a hairline, Pools for CLIProxyAPI, deprecated and archived: a note at the top of its text says so and that pools are now part of Provimux, with links to the Provimux item and to Pools on provimux.providers.dev; it has no download link. It is in no other list: not on the home page and not in the footer. Every item but "Earlier work" and Team vs Solo (no painting yet) has a watercolour painting |
 | `/consulting/` | Consulting: "What I offer", the two offers side by side (the talks and consulting, `#talks`, and the LLM cost audit, `#llm-cost-audit`, with its fixed price), under them "What the audit rests on" (providers.dev, pi-cache-keeper, Provimux), then the Enhanced Forge Flow |
-| `/ro/audit-cost-llm/` | The LLM cost audit in Romanian (`lang="ro"`): the offer and its price beside what the audit checks, then what it rests on. The one page that is not in English: see Two languages |
 | `/about/` | About: his portrait, the timeline, teaching and mentoring (with a watercolour painting), what colleagues say (nine quotes) and skills |
 | `/articles/` | Writing: the archive, grouped as guides, building with AI agents, and the Java and Spring archive. Articles only: no videos section |
 | `/articles/<slug>/` | The 19 articles, one folder each, images in the article's own `images/` |
@@ -183,17 +182,6 @@ three tools on the home quotes' three equal columns from 64 em, each with its ow
 What it says of a tool comes from that tool's README or site: released or measured facts only, and a measurement that
 is someone else's is credited to them.
 
-### Two languages
-
-The site is in English. One page is in Romanian: `/ro/audit-cost-llm/`, the LLM cost audit, written in Romanian and
-not translated word for word. It is `<html lang="ro">`, with `og:locale` `ro_RO`; its header and footer stay in
-English (`lang="en"` on both), because they name English pages, and its links to English pages carry `hreflang="en"`.
-It and `/consulting/` name each other in the head (`<link rel="alternate" hreflang="en|ro|x-default">`, the same three
-lines on both, `x-default` the English page) and in the text ("În română" under the audit, "In English" under the
-Romanian offer). The price, what the audit covers and what it rests on must say the same in both: change one, change
-the other. A number takes the language's own form (`€1,000` and `$0.19` in English, `1.000 €` and `0,19 $` in
-Romanian, with a no-break space before the sign).
-
 ### Motion
 
 Almost none. Links and buttons answer the pointer with colour only. The only animations are the Forge trace on
@@ -212,7 +200,7 @@ deploy, run the check over every page in the sitemap, not only the home page (se
 
 ## Anchors that other sites link to
 
-Keep `id="llm-cost-audit"` on `/consulting/`: the home page, `/work/`, the Romanian page and the products' pages link to
+Keep `id="llm-cost-audit"` on `/consulting/`: the home page, `/work/` and the products' pages link to
 `https://ngvoicu.dev/consulting/#llm-cost-audit`. Keep `id="consulting"` on the home page: the product READMEs and sites link to
 `https://ngvoicu.dev/#consulting`, which lands on its short consulting section (the menu goes to `/consulting/`). `#open-source`, `#specmint`, `#kluris`, `#consensflow`
 and `#work` also still resolve; the home page and `/work/` also carry `#providers-dev`, `#provimux` and `#pi-cache-keeper`. `videos/thumbs/specmint.jpg` and `videos/thumbs/kluris.jpg`
@@ -239,8 +227,7 @@ Every rule here applies to every indexable page, so a new page starts from a pag
 - **Dates.** `datePublished` is the date a piece was first published anywhere, Medium included, not the day it reached
   this site. `dateModified` changes only when the words change.
 - **The offer's structured data.** `/consulting/` carries two `Service` nodes: the consulting as a whole (`#service`)
-  and the audit (`#llm-cost-audit`) with its `Offer` (`price` `1000`, `priceCurrency` `EUR`). The Romanian page
-  describes the same audit node in Romanian. When the price changes, both change, with the text.
+  and the audit (`#llm-cost-audit`) with its `Offer` (`price` `1000`, `priceCurrency` `EUR`). When the price changes, it changes there and in the text.
 - **Structured data.** One `Person` (`"@id": "https://ngvoicu.dev/#person"`), defined in full and identically on the home
   page and About. Every other block (articles, videos, breadcrumbs) refers to it by `@id` and does not repeat it. Never
   `LocalBusiness` or `ProfessionalService`, and no `address`, `geo` or `areaServed`.

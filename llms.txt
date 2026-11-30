@@ -22,11 +22,14 @@ Contact: office@ngvoicu.dev
 - [Kluris](https://kluris.ngvoicu.dev/): Shared, human-curated, git-backed knowledge brains for AI agents, kept in sync across a team.
 - [Specmint](https://specmint.ngvoicu.dev/): Spec-driven development for AI coding agents: durable, resumable specs for Claude Code, Cursor, Codex and Gemini CLI.
 - [providers.dev](https://providers.dev/): Context, output, pricing and prompt caching by model, provider and access method.
-- [Team vs Solo](https://teamvssolo.providers.dev/): A benchmark of coding models by providers.dev: the same written request goes to one model alone and to a chief model with workers.
 - [Provimux](https://provimux.providers.dev/): A self-hosted AI gateway: one OpenAI-, Claude- and Gemini-compatible endpoint for your API keys and accounts.
 - [pi-provimux](https://github.com/ngvoicu/pi-provimux): Use your AI API keys in Pi through Provimux or CLIProxyAPI.
 - [pi-cache-keeper](https://pi-cache-keeper.providers.dev/): Summarize long Pi chats for less.
 - [GitHub: ngvoicu](https://github.com/ngvoicu): The repositories.
+
+## Benchmark
+
+- [Team vs Solo](https://teamvssolo.providers.dev/): A benchmark of coding models by providers.dev: the same written request goes to one model alone and to a chief model with workers. Hidden checks score what each built, and each run is measured on its price and its time.
 
 ## Guides
 

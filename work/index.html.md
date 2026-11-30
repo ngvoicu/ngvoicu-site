@@ -133,7 +133,7 @@ A senior colleague, about the library a colleague and I rewrote
 
 ## Open source
 
-Six MIT-licensed tools for AI coding agents and the models behind them, all from 2026. I build them and use them in my own work.
+Six MIT-licensed tools for AI coding agents and the models behind them, all from 2026. I build them and use them in my own work. The providers.dev family also holds a benchmark, Team vs Solo, whose code is not public.
 
 ### Specmint
 
@@ -219,7 +219,7 @@ curl -fsSL https://kluris.ngvoicu.dev/install.sh | sh
 
 ### The providers.dev family
 
-A second family, since November 2026, under its own name: the models behind the agents, as each provider and access method really exposes them, and tools to use them well. I use them to cut what teams pay for their models: [the LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit).
+A second family, since November 2026, under its own name: the models behind the agents, as each provider and access method really exposes them, tools to use them well, and a benchmark of a chief with workers against one model alone. I use them to cut what teams pay for their models: [the LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit).
 
 #### providers.dev
 
@@ -235,7 +235,6 @@ A second family, since November 2026, under its own name: the models behind the 
 - Each provider’s model list as the vendor itself gives it to a signed-in account, read every day.
 - Prices: list prices only, each the one in effect when the data was published, with the dated changes that come next. A subscription entry shows the API list price of the same model.
 - The site and the API: a page for every model, provider and entry, and a read-only JSON API with no key, one contract every object keeps, an OpenAPI document and versions. `/api/v1/pi-providers` says which providers.dev provider each of Pi’s providers is, with an API key and with a login.
-- Team vs Solo, its benchmark of coding models: the same written request goes to one model alone and to a chief model with workers; hidden checks score what each built, with each run’s price at list prices and its time.
 
 **Stack:** TypeScript and Astro on Cloudflare Workers, the pages built at deploy. groundtruth is TypeScript on Node, with no runtime dependencies, and Python to drive the vendors’ clients.
 
@@ -247,7 +246,6 @@ curl https://providers.dev/api/v1/models/anthropic/claude-opus-5-5
 
 - [providers.dev](https://providers.dev)
 - [The API](https://providers.dev/docs/api/)
-- [Team vs Solo](https://teamvssolo.providers.dev)
 - [Source on GitHub](https://github.com/ngvoicu/providers.dev)
 - [groundtruth on GitHub](https://github.com/ngvoicu/groundtruth)
 
@@ -323,6 +321,23 @@ pi install npm:pi-cache-keeper
 - [Source on GitHub](https://github.com/ngvoicu/pi-cache-keeper)
 - [On npm](https://www.npmjs.com/package/pi-cache-keeper)
 - [Changelog](https://github.com/ngvoicu/pi-cache-keeper/blob/main/CHANGELOG.md)
+
+#### Team vs Solo
+
+**What it is.** One model alone, or a chief with workers? Team vs Solo is a benchmark of coding models by providers.dev. It gives the same written request to one coding model working alone and to a chief model that hands tasks to workers. Hidden checks score what each one built, and each run is also measured on its price, the tokens at list prices, and on its time on the clock. The question: does a chief with workers match the best single model, and at what price and time? The first round is being played; its results appear on the site when it is complete.
+
+**My part.** I built it:
+
+- Three ways to do the same request: Solo, one model alone; Delegation, a chief that hands tasks to workers and reads their reports; and Active, where the chief and its workers also talk while a worker works. The models work in their usual coding tools: Claude Code, Codex or Pi.
+- Three tests, each one written request for a piece of software: Tally (extend an accounting tool from version 1.0 to 2.0), Conduit (a blog app: a Go server and a plain web front) and Valkey (a Valkey-compatible server in Go or Rust).
+- The score: the number of cases the finished build passed, counted by checks the models never see. For Valkey they are 1,707 cases from a fixed subset of Valkey’s own public integration tests; for the other tests the checks are private.
+- Which runs count: a run is ranked only if it ended because the model said it was done and every check judged every one of its cases. Any other run is listed as not ranked, with the reason.
+- Keeping the checks out of reach: every session runs inside a lock of the operating system that refuses it the places where the checks are kept, and each run’s records are screened for reads outside the project.
+- What is public: the method and its limits, and the results of each round once it is complete, with one record for each run. The benchmark’s code and its requests are private.
+
+- [teamvssolo.providers.dev](https://teamvssolo.providers.dev)
+- [The method and its limits](https://teamvssolo.providers.dev/method/)
+- [The tests](https://teamvssolo.providers.dev/tests/)
 
 ### Pools for CLIProxyAPI
 

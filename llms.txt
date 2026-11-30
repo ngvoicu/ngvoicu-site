@@ -25,11 +25,8 @@ Contact: office@ngvoicu.dev
 - [Provimux](https://provimux.providers.dev/): A self-hosted AI gateway: one OpenAI-, Claude- and Gemini-compatible endpoint for your API keys and accounts.
 - [pi-provimux](https://github.com/ngvoicu/pi-provimux): Use your AI API keys in Pi through Provimux or CLIProxyAPI.
 - [pi-cache-keeper](https://pi-cache-keeper.providers.dev/): Summarize long Pi chats for less.
-- [GitHub: ngvoicu](https://github.com/ngvoicu): The repositories.
-
-## Benchmark
-
 - [Team vs Solo](https://teamvssolo.providers.dev/): A benchmark of coding models by providers.dev: the same written request goes to one model alone and to a chief model with workers. Hidden checks score what each built, and each run is measured on its price and its time.
+- [GitHub: ngvoicu](https://github.com/ngvoicu): The repositories.
 
 ## Guides
 

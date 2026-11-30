@@ -133,7 +133,7 @@ A senior colleague, about the library a colleague and I rewrote
 
 ## Open source
 
-Six MIT-licensed tools for AI coding agents and the models behind them, all from 2026. I build them and use them in my own work. The providers.dev family also holds a benchmark, Team vs Solo, whose code is not public.
+Six MIT-licensed tools for AI coding agents and the models behind them, and a benchmark with a public method and public results, all from 2026. I build them and use them in my own work.
 
 ### Specmint
 
@@ -326,14 +326,14 @@ pi install npm:pi-cache-keeper
 
 **What it is.** One model alone, or a chief with workers? Team vs Solo is a benchmark of coding models by providers.dev. It gives the same written request to one coding model working alone and to a chief model that hands tasks to workers. Hidden checks score what each one built, and each run is also measured on its price, the tokens at list prices, and on its time on the clock. The question: does a chief with workers match the best single model, and at what price and time? The first round is being played; its results appear on the site when it is complete.
 
-**My part.** I built it:
+**My part.** I build the tests, and I publish the method and the results openly:
 
 - Three ways to do the same request: Solo, one model alone; Delegation, a chief that hands tasks to workers and reads their reports; and Active, where the chief and its workers also talk while a worker works. The models work in their usual coding tools: Claude Code, Codex or Pi.
 - Three tests, each one written request for a piece of software: Tally (extend an accounting tool from version 1.0 to 2.0), Conduit (a blog app: a Go server and a plain web front) and Valkey (a Valkey-compatible server in Go or Rust).
 - The score: the number of cases the finished build passed, counted by checks the models never see. For Valkey they are 1,707 cases from a fixed subset of Valkey’s own public integration tests; for the other tests the checks are private.
 - Which runs count: a run is ranked only if it ended because the model said it was done and every check judged every one of its cases. Any other run is listed as not ranked, with the reason.
 - Keeping the checks out of reach: every session runs inside a lock of the operating system that refuses it the places where the checks are kept, and each run’s records are screened for reads outside the project.
-- What is public: the method and its limits, and the results of each round once it is complete, with one record for each run. The benchmark’s code and its requests are private.
+- What is public: the method and its limits, and the results of each round once it is complete, with one record for each run. The requests and the hidden checks stay private, so every run stays fair.
 
 - [teamvssolo.providers.dev](https://teamvssolo.providers.dev)
 - [The method and its limits](https://teamvssolo.providers.dev/method/)

@@ -80,7 +80,7 @@
       "@id": "https://ngvoicu.dev/work/#open-source",
       "name": "Open source",
       "url": "https://ngvoicu.dev/work/#open-source",
-      "numberOfItems": 6,
+      "numberOfItems": 7,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -173,17 +173,21 @@
               "codeRepository": "https://github.com/nicobailon/pi-cached-compaction"
             }
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://ngvoicu.dev/work/#team-vs-solo",
+            "name": "Team vs Solo",
+            "url": "https://teamvssolo.providers.dev",
+            "author": {
+              "@id": "https://ngvoicu.dev/#person"
+            }
+          }
         }
       ]
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://ngvoicu.dev/work/#team-vs-solo",
-      "name": "Team vs Solo",
-      "url": "https://teamvssolo.providers.dev",
-      "author": {
-        "@id": "https://ngvoicu.dev/#person"
-      }
     }
   ]
 }
@@ -642,7 +646,7 @@
     <div class="wrap"><div class="sec-grid">
       <h2 id="open-source-title">Open source</h2>
       <div class="sec-body">
-        <p class="sec-intro">Six MIT-licensed tools for AI coding agents and the models behind them, all from 2026. I build them and use them in my own work. The providers.dev family also holds a benchmark, Team vs Solo, whose code is not public.</p>
+        <p class="sec-intro">Six MIT-licensed tools for AI coding agents and the models behind them, and a benchmark with a public method and public results, all from 2026. I build them and use them in my own work.</p>
         <article class="item" id="specmint" aria-labelledby="specmint-title">
           <h3 id="specmint-title"><span class="logo-tile"><img src="/images/brand/specmint-logo.webp" width="146" height="160" alt="" loading="lazy" decoding="async"></span>Specmint</h3>
           <div class="item-art"><img src="/images/work/specmint-800.webp" srcset="/images/work/specmint-400.webp 400w, /images/work/specmint-800.webp 800w, /images/work/specmint-1200.webp 1200w" sizes="(min-width: 77em) 278px, (min-width: 64em) calc((100vw - 400px) / 3), (min-width: 48em) calc((92vw - 80px) / 3), min(20rem, calc(100vw - 2rem))" width="1200" height="900" alt="Two hands pass a checklist document from one terminal window to another, like a baton" loading="lazy" decoding="async"></div>
@@ -730,8 +734,8 @@ brew services start provimux</code></pre>
             <h4 id="team-vs-solo-title"><span class="logo-tile own"><img src="/images/brand/team-vs-solo-logo.svg" width="32" height="32" alt="" loading="lazy" decoding="async"></span>Team vs Solo</h4>
             <div class="item-text">
               <p><strong>What it is.</strong> One model alone, or a chief with workers? Team vs Solo is a benchmark of coding models by providers.dev. It gives the same written request to one coding model working alone and to a chief model that hands tasks to workers. Hidden checks score what each one built, and each run is also measured on its price, the tokens at list prices, and on its time on the clock. The question: does a chief with workers match the best single model, and at what price and time? The first round is being played; its results appear on the site when it is complete.</p>
-              <p><strong>My part.</strong> I built it:</p>
-              <ul><li>Three ways to do the same request: Solo, one model alone; Delegation, a chief that hands tasks to workers and reads their reports; and Active, where the chief and its workers also talk while a worker works. The models work in their usual coding tools: Claude Code, Codex or Pi.</li><li>Three tests, each one written request for a piece of software: Tally (extend an accounting tool from version 1.0 to 2.0), Conduit (a blog app: a Go server and a plain web front) and Valkey (a Valkey-compatible server in Go or Rust).</li><li>The score: the number of cases the finished build passed, counted by checks the models never see. For Valkey they are 1,707 cases from a fixed subset of Valkey’s own public integration tests; for the other tests the checks are private.</li><li>Which runs count: a run is ranked only if it ended because the model said it was done and every check judged every one of its cases. Any other run is listed as not ranked, with the reason.</li><li>Keeping the checks out of reach: every session runs inside a lock of the operating system that refuses it the places where the checks are kept, and each run’s records are screened for reads outside the project.</li><li>What is public: the method and its limits, and the results of each round once it is complete, with one record for each run. The benchmark’s code and its requests are private.</li></ul>
+              <p><strong>My part.</strong> I build the tests, and I publish the method and the results openly:</p>
+              <ul><li>Three ways to do the same request: Solo, one model alone; Delegation, a chief that hands tasks to workers and reads their reports; and Active, where the chief and its workers also talk while a worker works. The models work in their usual coding tools: Claude Code, Codex or Pi.</li><li>Three tests, each one written request for a piece of software: Tally (extend an accounting tool from version 1.0 to 2.0), Conduit (a blog app: a Go server and a plain web front) and Valkey (a Valkey-compatible server in Go or Rust).</li><li>The score: the number of cases the finished build passed, counted by checks the models never see. For Valkey they are 1,707 cases from a fixed subset of Valkey’s own public integration tests; for the other tests the checks are private.</li><li>Which runs count: a run is ranked only if it ended because the model said it was done and every check judged every one of its cases. Any other run is listed as not ranked, with the reason.</li><li>Keeping the checks out of reach: every session runs inside a lock of the operating system that refuses it the places where the checks are kept, and each run’s records are screened for reads outside the project.</li><li>What is public: the method and its limits, and the results of each round once it is complete, with one record for each run. The requests and the hidden checks stay private, so every run stays fair.</li></ul>
               <ul class="item-links"><li><a href="https://teamvssolo.providers.dev">teamvssolo.providers.dev</a></li><li><a href="https://teamvssolo.providers.dev/method/">The method and its limits</a></li><li><a href="https://teamvssolo.providers.dev/tests/">The tests</a></li></ul>
             </div>
           </article>

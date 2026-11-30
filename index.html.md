@@ -35,7 +35,7 @@ My software company, since 2016. We build AI integrations and custom software fo
 
 ### Open source
 
-Six MIT-licensed tools for AI coding agents and the models behind them.
+Six MIT-licensed tools for AI coding agents and the models behind them, and a benchmark.
 
 - [Specmint](https://ngvoicu.dev/work/#specmint)
 - [Kluris](https://ngvoicu.dev/work/#kluris)
@@ -44,6 +44,7 @@ Six MIT-licensed tools for AI coding agents and the models behind them.
   - [providers.dev](https://ngvoicu.dev/work/#providers-dev)
   - [Provimux](https://ngvoicu.dev/work/#provimux)
   - [pi-cache-keeper](https://ngvoicu.dev/work/#pi-cache-keeper)
+  - [Team vs Solo](https://ngvoicu.dev/work/#team-vs-solo)
 
 [All my work](https://ngvoicu.dev/work/)
 

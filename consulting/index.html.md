@@ -46,7 +46,7 @@ My open-source work on the same questions.
 
 - [pi-cache-keeper](https://pi-cache-keeper.providers.dev)
 
-  It makes Pi’s compaction read from the warm cache. Built on Nico Bailon’s pi-cached-compaction: in his replay of a 667k-token session, the summary cost $0.19 at API rates, against about $1.40 estimated for Pi’s own.
+  It makes Pi’s compaction read from the warm cache. Built on Nico Bailon’s pi-cached-compaction. In our run of a 642k-token session, at Anthropic’s list prices, its compaction cost $0.224, against $0.796 for Pi’s own: 72% less.
 
 - [Provimux](https://provimux.providers.dev)
 

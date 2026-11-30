@@ -44,6 +44,7 @@ pure-white border and an exact 1600 × 1200 (the raw files are 1448 × 1086).
 | `work/providers-dev.png` | **In use** | A ledger of model cards in rows, fed by four windows; a robot times an hourglass with a stopwatch, and a person with a magnifying glass looks at two pinned notes with a small warning triangle between them. Generated with `work/kluris.png`, `work/cpa-pools.png` and `work/consensflow.png` as style references. Source of `images/work/providers-dev-{400,800,1200}.webp`, on `/work/#providers-dev`. |
 | `work/provimux.png` | **In use** | Three robot terminals and a person at a laptop, each holding the same golden key, send lines into one stone archway with a key in its lock; lines run on to six windows holding keys and ID badges, and a small tag flies back from the second. Generated with the same three style references. Source of `images/work/provimux-{400,800,1200}.webp`, on `/work/#provimux`. |
 | `work/pi-cache-keeper.png` | **In use** | A long scroll from a robot's terminal runs through a glowing amber jar of rolled pages, and robot hands fold its end into one short card; an hourglass runs low, a small robot tends the flame under the jar, and a person walks off with a coffee mug. Generated with the same three style references. Source of `images/work/pi-cache-keeper-{400,800,1200}.webp`, on `/work/#pi-cache-keeper`. |
+| `work/team-vs-solo.png` | **In use** | One robot alone at its laptop, and a chief robot handing cards to three worker robots, build the same flywheel machine from one pinned plan; a box of hidden checks, a stopwatch and a price tag hang above, and a person compares the two finished machines. Source of `images/work/team-vs-solo-{400,800,1200}.webp`, on `/work/#team-vs-solo`. |
 | `about/mentoring-watercolor.png` | **In use** | Gabriel pairing with a younger colleague at one laptop, pointing at the screen while the colleague types, with a mug and a stack of notes beside them. Source of `images/about/mentoring-{400,800,1200}.webp`, in About's "Teaching and mentoring". |
 | `logo-v5/S4-ink-stamp-raw.png` | Raw | Of `S4-ink-stamp.png`. |
 | `logo-v4/L1-full-signature-raw.png` | Raw | Of `L1-full-signature.png`. |
@@ -62,6 +63,7 @@ pure-white border and an exact 1600 × 1200 (the raw files are 1448 × 1086).
 | `work/providers-dev-raw.png` | Raw | The untouched generator output (1448 × 1086) of `providers-dev.png`. |
 | `work/provimux-raw.png` | Raw | The untouched generator output (1448 × 1086) of `provimux.png`. |
 | `work/pi-cache-keeper-raw.png` | Raw | The untouched generator output (1448 × 1086) of `pi-cache-keeper.png`. |
+| `work/team-vs-solo-raw.png` | Raw | The untouched generator output (1448 × 1086) of `team-vs-solo.png`. |
 | `about/mentoring-watercolor-raw.png` | Raw | Of `mentoring-watercolor.png`. |
 | `logo-v3/gv-signature.png` | Earlier choice | A handwritten "GV" on its own, black on white: the earlier header mark and favicons, before the ink stamp. |
 | `logo-v3/gv-signature.svg` | Earlier choice | The traced vector master of that header mark. |

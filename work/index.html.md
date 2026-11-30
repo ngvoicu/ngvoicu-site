@@ -324,6 +324,8 @@ pi install npm:pi-cache-keeper
 
 #### Team vs Solo
 
+![One robot alone at its laptop, and a chief robot handing cards to three worker robots, build the same flywheel machine from one pinned plan; a box of hidden checks, a stopwatch and a price tag hang above, and a person compares the two finished machines](https://ngvoicu.dev/images/work/team-vs-solo-800.webp)
+
 **What it is.** One model alone, or a chief with workers? Team vs Solo is a benchmark of coding models by providers.dev. It gives the same written request to one coding model working alone and to a chief model that hands tasks to workers. Hidden checks score what each one built, and each run is also measured on its price, the tokens at list prices, and on its time on the clock. The question: does a chief with workers match the best single model, and at what price and time? The first round is being played; its results appear on the site when it is complete.
 
 **My part.** I build the tests, and I publish the method and the results openly:

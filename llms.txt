@@ -10,7 +10,7 @@ Contact: office@ngvoicu.dev
 
 - [Home](https://ngvoicu.dev/index.html.md): Gabriel Voicu, software engineer: AI agents for large systems, AI-native consulting, LLM cost audits and open source: ConsensFlow, providers.dev, Provimux.
 - [Work](https://ngvoicu.dev/work/index.html.md): Enterprise AI agents, application security, ZeeSpire, and open source: Specmint, Kluris, ConsensFlow, providers.dev, Provimux, pi-provimux, pi-cache-keeper.
-- [Consulting](https://ngvoicu.dev/consulting/index.html.md): I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your model bill: €1,000, fixed.
+- [Consulting](https://ngvoicu.dev/consulting/index.html.md): I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your bill: €1,000 + VAT, fixed.
 - [About](https://ngvoicu.dev/about/index.html.md): Gabriel Voicu, software engineer: from web design to Java, application security and AI agents. My timeline, teaching, what colleagues say and my skills.
 - [Writing](https://ngvoicu.dev/articles/index.html.md): Articles by Gabriel Voicu since 2019: a field guide to Rust for Java developers, building software with AI agents, and a Java and Spring archive.
 - [Videos](https://ngvoicu.dev/videos/index.html.md): Short videos of Specmint and Kluris recorded from real runs, the earlier plugin version of ConsensFlow kept as history, and Java screencasts from 2016 to 2022.

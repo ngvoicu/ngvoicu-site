@@ -1,6 +1,6 @@
 ---
 title: "AI-native consulting and LLM cost audit — Gabriel Voicu"
-description: "I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your model bill: €1,000, fixed."
+description: "I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your bill: €1,000 + VAT, fixed."
 canonical: https://ngvoicu.dev/consulting/
 author: Gabriel Voicu
 ---
@@ -32,7 +32,7 @@ For teams that use coding agents or LLM APIs. I read your usage and your configu
 
 **What you get.** A written report with each change and its saving, measured on your own traffic, and a call to go through it.
 
-Price: €1,000 fixed price
+Price: €1,000 + VAT, fixed price
 
 [Email me about an audit](mailto:office@ngvoicu.dev?subject=LLM%20cost%20audit)
 

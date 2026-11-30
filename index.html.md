@@ -66,7 +66,7 @@ Six MIT-licensed tools for AI coding agents and the models behind them, and a be
 
 I help engineering teams start building software with coding agents. My talks and workshops go from “what is an LLM?” all the way to AI-native companies, software factories and AgentOS. I also run hands-on training for developers, and I can join a team and set it up in their own repositories: instruction files for the agents, a first spec, a shared knowledge base, review gates, and the security guardrails to run agents safely. I work on-site or remotely.
 
-I also cut what a team pays for Claude, OpenAI or Gemini: an [LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit), with a written report of each change and its saving, for a fixed €1,000.
+I also cut what a team pays for Claude, OpenAI or Gemini: an [LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit), with a written report of each change and its saving, for a fixed €1,000 + VAT.
 
 [More about consulting](https://ngvoicu.dev/consulting/)
 

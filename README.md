@@ -227,7 +227,7 @@ Every rule here applies to every indexable page, so a new page starts from a pag
 - **Dates.** `datePublished` is the date a piece was first published anywhere, Medium included, not the day it reached
   this site. `dateModified` changes only when the words change.
 - **The offer's structured data.** `/consulting/` carries two `Service` nodes: the consulting as a whole (`#service`)
-  and the audit (`#llm-cost-audit`) with its `Offer` (`price` `1000`, `priceCurrency` `EUR`). When the price changes, it changes there and in the text.
+  and the audit (`#llm-cost-audit`) with its `Offer` (`price` `1000`, `priceCurrency` `EUR`, and a `priceSpecification` with `valueAddedTaxIncluded` `false`: the price is before VAT, and the page says "+ VAT"). When the price changes, it changes there and in the text.
 - **Structured data.** One `Person` (`"@id": "https://ngvoicu.dev/#person"`), defined in full and identically on the home
   page and About. Every other block (articles, videos, breadcrumbs) refers to it by `@id` and does not repeat it. Never
   `LocalBusiness` or `ProfessionalService`, and no `address`, `geo` or `areaServed`.

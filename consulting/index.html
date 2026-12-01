@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI-native consulting and LLM cost audit — Gabriel Voicu</title>
-<meta name="description" content="I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your bill: €1,000 + VAT, fixed.">
+<title>Consulting: coding-agent setup and workshop — Gabriel Voicu</title>
+<meta name="description" content="Two fixed-price offers for teams that pay for coding agents: a setup with Provimux for €1,000 + VAT, and a half-day workshop on agent costs for €1,500 + VAT.">
 <meta name="author" content="Gabriel Voicu">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://ngvoicu.dev/consulting/">
@@ -13,8 +13,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ngvoicu.dev/consulting/">
-<meta property="og:title" content="AI-native consulting and LLM cost audit">
-<meta property="og:description" content="I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your bill: €1,000 + VAT, fixed.">
+<meta property="og:title" content="Consulting: coding-agent setup and workshop">
+<meta property="og:description" content="Two fixed-price offers for teams that pay for coding agents: a setup with Provimux for €1,000 + VAT, and a half-day workshop on agent costs for €1,500 + VAT.">
 <meta property="og:site_name" content="Gabriel Voicu">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://ngvoicu.dev/images/brand/og-site.png">
@@ -22,8 +22,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Gabriel Voicu, software engineer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI-native consulting and LLM cost audit">
-<meta name="twitter:description" content="I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your bill: €1,000 + VAT, fixed.">
+<meta name="twitter:title" content="Consulting: coding-agent setup and workshop">
+<meta name="twitter:description" content="Two fixed-price offers for teams that pay for coding agents: a setup with Provimux for €1,000 + VAT, and a half-day workshop on agent costs for €1,500 + VAT.">
 <meta name="twitter:image" content="https://ngvoicu.dev/images/brand/og-site.png">
 <meta name="twitter:image:alt" content="Gabriel Voicu, software engineer">
 
@@ -43,7 +43,7 @@
       "@id": "https://ngvoicu.dev/consulting/#page",
       "url": "https://ngvoicu.dev/consulting/",
       "name": "Consulting",
-      "description": "I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your bill: €1,000 + VAT, fixed.",
+      "description": "Two fixed-price offers for teams that pay for coding agents: a setup with Provimux for €1,000 + VAT, and a half-day workshop on agent costs for €1,500 + VAT.",
       "inLanguage": "en",
       "isPartOf": {
         "@type": "WebSite",
@@ -66,12 +66,13 @@
       "@id": "https://ngvoicu.dev/consulting/#service",
       "name": "Gabriel Voicu, consulting for engineering teams",
       "url": "https://ngvoicu.dev/consulting/",
-      "description": "Talks and workshops, hands-on training for developers, setting up coding agents in a team's repositories, and an LLM cost audit.",
+      "description": "A fixed-price coding-agent setup, a half-day workshop on what coding agents cost, talks, hands-on training for developers, and setting up coding agents in a team's repositories.",
       "serviceType": [
+        "Coding-agent setup",
+        "Workshop: Running coding agents without bill shock",
         "Talks and workshops",
         "Hands-on training for developers",
-        "Setting up coding agents in a team's repositories",
-        "LLM cost audit"
+        "Setting up coding agents in a team's repositories"
       ],
       "provider": {
         "@type": "Person",
@@ -82,11 +83,11 @@
     },
     {
       "@type": "Service",
-      "@id": "https://ngvoicu.dev/consulting/#llm-cost-audit",
-      "name": "LLM cost audit",
-      "url": "https://ngvoicu.dev/consulting/#llm-cost-audit",
-      "description": "An audit of what a team pays for Claude, OpenAI or Gemini: where the tokens go by model and route, whether the prompt cache is read and how long it lasts, compaction, and the model and route choice. A written report with each change and its saving, and a call to go through it.",
-      "serviceType": "LLM cost audit",
+      "@id": "https://ngvoicu.dev/consulting/#agent-setup",
+      "name": "Coding-agent setup",
+      "url": "https://ngvoicu.dev/consulting/#agent-setup",
+      "description": "For a team that pays for coding agents (Claude Code, Codex, Pi or similar) on API keys or subscriptions and wants the bill under control. Done remotely, with the team's admin, within 5 working days of the start: Provimux, the open-source gateway, installed and configured for the team's API keys, with a key per person, fallbacks and cost per person; pi-cache-keeper and pi-provimux where the team uses Pi; the cache and compaction settings of Claude Code and Codex; a short note of what was set and why. The team's keys stay on its machines. One check-in call after two weeks is included.",
+      "serviceType": "Coding-agent setup",
       "provider": {
         "@type": "Person",
         "@id": "https://ngvoicu.dev/#person",
@@ -103,7 +104,33 @@
           "priceCurrency": "EUR",
           "valueAddedTaxIncluded": false
         },
-        "url": "https://ngvoicu.dev/consulting/#llm-cost-audit"
+        "url": "https://ngvoicu.dev/consulting/#agent-setup"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://ngvoicu.dev/consulting/#workshop",
+      "name": "Workshop: Running coding agents without bill shock",
+      "url": "https://ngvoicu.dev/consulting/#workshop",
+      "description": "A half-day workshop for an engineering team, remote or in person in Romania: how prompt caches work and how long they really last per provider and plan, what idle breaks and compaction cost, choosing models per task, subscriptions versus API keys, and gateway setup.",
+      "serviceType": "Workshop",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://ngvoicu.dev/#person",
+        "name": "Gabriel Voicu",
+        "url": "https://ngvoicu.dev/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "1500",
+        "priceCurrency": "EUR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "1500",
+          "priceCurrency": "EUR",
+          "valueAddedTaxIncluded": false
+        },
+        "url": "https://ngvoicu.dev/consulting/#workshop"
       }
     },
     {
@@ -335,49 +362,90 @@
   .page-head h1 { font-size: var(--fs-h1); font-weight: 750; line-height: 1.1; letter-spacing: -.025em; }
   .dateline { margin-top: .875rem; font-size: var(--fs-small); color: var(--quiet); }
 
-  /* ---------- Consulting: the two offers side by side, on two equal columns and the home quotes' 2.5rem gap from 48em; below that they
-     stack, with a hairline between them. Each is its tile and name, one lead line, its text and its actions. The workshops' column ends
-     with the workshop painting (white paper, no frame, at most 20rem wide below 48em); the audit's carries its price, large, over the
-     home page's yellow hand-drawn underline. ---------- */
+  /* ---------- Consulting: the two fixed-price offers side by side, on two equal columns and the home quotes' 2.5rem gap from 48em; below
+     that they stack, with a hairline between them. Each opens with its head: its tile and name, its price (large, over the home page's
+     yellow hand-drawn underline), one lead line and its email button. Under a hairline come its terms. Where the browser has subgrid the
+     two heads share one row, so the hairlines and the terms start on the same line. The workshop's column ends with the workshop painting
+     (white paper, no frame, at most 20rem wide below 48em). ---------- */
   .offers { display: grid; gap: 2.25rem 2.5rem; }
-  .offer { min-width: 0; }
+  .offer { position: relative; min-width: 0; }
   .offer + .offer { padding-top: 2.25rem; border-top: 1px solid var(--rule); }
-  .offer > * + * { margin-top: .875rem; }
+  /* the audit's old address, #llm-cost-audit, which other sites link: an empty mark at the top of the setup offer */
+  .old-anchor { position: absolute; left: 0; top: 0; width: 0; height: 0; }
   .offer h3 { display: flex; align-items: center; gap: .75rem; font-size: var(--fs-h3); }
-  .offer-lead { font-size: var(--fs-lead); font-weight: 550; line-height: 1.4; letter-spacing: -.005em; text-wrap: balance; }
-  .offer ul { padding-left: 1.25rem; }
-  .offer li + li { margin-top: .375rem; }
-  .offer li::marker { color: var(--quiet); }
-  .offer .actions { margin-top: 1.5rem; }
-  .price + .actions { margin-top: 1.25rem; }
-  .offer-art { width: min(100%, 20rem); margin-top: 1.5rem; }
-  .offer-art img { display: block; width: 100%; height: auto; }
-  .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-top: 1.5rem; padding-bottom: .375rem; line-height: 1.2; }
+  .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-top: 1.125rem; padding-bottom: .375rem; line-height: 1.2; }
   .price-fig { position: relative; font-size: clamp(2.25rem, 1.9rem + 1.4vw, 2.75rem); font-weight: 750; letter-spacing: -.025em; font-variant-numeric: lining-nums; white-space: nowrap; }
   .price-note { color: var(--quiet); }
   .scribble { position: absolute; left: 0; bottom: -.16em; width: 100%; height: .28em; overflow: visible; color: var(--sun); }
-  /* What the audit rests on: his three tools on the home quotes' three equal columns from 64em, each its own tile, its name and two or three lines */
-  .proof { margin-top: 2.25rem; padding-top: 2.25rem; border-top: 1px solid var(--rule); }
-  .proof h3 { font-size: var(--fs-h3); }
+  .offer-lead { margin-top: 1.125rem; font-size: var(--fs-lead); font-weight: 550; line-height: 1.4; letter-spacing: -.005em; text-wrap: balance; }
+  .offer .actions { margin-top: 1.5rem; gap: .5rem 1.25rem; }
+  .mail-note { color: var(--quiet); font-size: var(--fs-small); font-weight: 400; }
+  .mail-note a { color: var(--quiet); }
+  .mail-note a:hover { color: var(--text); }
+  .offer-body { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+  .offer-body > * + * { margin-top: .875rem; }
+  .offer ul { padding-left: 1.25rem; }
+  .offer li + li { margin-top: .375rem; }
+  .offer li::marker { color: var(--quiet); }
+  .offer-art { width: min(100%, 20rem); margin-top: 1.5rem; }
+  .offer-art img { display: block; width: 100%; height: auto; }
+  .offers-more { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--quiet); }
+  @media (width >= 48em) {
+    .offers { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+    .offer + .offer { padding-top: 0; border-top: 0; }
+    .offer-art { width: 100%; }
+    @supports (grid-template-rows: subgrid) {
+      .offers { grid-template-rows: auto auto; row-gap: 0; }
+      .offer { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+    }
+  }
+
+  /* What they rest on: our measurement, drawn. Five costs of one session as bars on one scale ($5.14 is the full width), so a bar's
+     length is its dollars: a hollow bar for what it costs without pi-cache-keeper, a solid green one with it. The figure stands at the
+     bar's end. From 48em a row is the home quotes' three columns: its name and note in the first, the bar across the other two. */
+  .measure h3, .proof h3 { font-size: var(--fs-h3); }
   .sec-intro { margin-top: .5rem; color: var(--quiet); }
+  .m-group { margin-top: 1.75rem; }
+  .m-group h4 { font-size: 1rem; font-weight: 650; letter-spacing: 0; }
+  .bars { list-style: none; padding: 0; margin-top: .25rem; }
+  .bars li { display: grid; gap: .125rem 2.5rem; padding-block: .75rem; border-bottom: 1px solid var(--rule); line-height: 1.45; }
+  .b-val { display: flex; align-items: center; gap: .625rem; min-height: 1.6rem; }
+  .bar {
+    flex: none; width: calc(var(--v) * (100% - 4.25rem)); min-width: 3px; height: .875rem; border-radius: 2px;
+    background: var(--panel); box-shadow: inset 0 0 0 1.5px var(--quiet);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .ours .bar { background: var(--accent); box-shadow: none; }
+  .b-fig { font-weight: 650; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+  .ours .b-label { font-weight: 650; }
+  .b-note { color: var(--quiet); font-size: var(--fs-small); }
+  .m-foot { margin-top: 1.25rem; color: var(--quiet); font-size: var(--fs-small); line-height: 1.6; }
+  @media (width >= 48em) {
+    .bars li { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .b-label, .b-note { grid-column: 1; }
+    .b-val { grid-column: 2 / span 2; grid-row: 1 / span 2; align-self: start; }
+  }
+  /* My open-source work: his three tools on the home quotes' three equal columns from 64em, each its own tile, its name and two or three lines */
+  .proof { margin-top: 2.5rem; }
   .proof-list { list-style: none; padding: 0; margin-top: 1.5rem; display: grid; gap: 1.5rem 2.5rem; }
   .proof-name { display: flex; align-items: center; gap: .75rem; font-weight: 650; }
   .proof-name + p { margin-top: .5rem; }
   .logo-tile.own { background: none; }
   .logo-tile.own img { width: 100%; height: 100%; }
   @media (width >= 64em) { .proof-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  @media (width >= 48em) {
-    .offers { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
-    .offer + .offer { padding-top: 0; border-top: 0; }
-    .offer-art { width: 100%; }
-  }
+
+  /* Talks and consulting: one lead line, the text and its actions, on the full column */
+  .talks > * + * { margin-top: .875rem; }
+  .talks .offer-lead { margin-top: 0; }
+  .talks .actions { margin-top: 1.5rem; }
+
   .logo-tile {
     flex: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 8px;
     background: #021720; overflow: hidden;
   }
   .logo-tile img { width: auto; height: 1.75rem; }
   .logo-tile.cf img { height: 2.25rem; }
-  /* The offers' tiles: each mark on its own white ground (the GV stamp, the audit's euro sign), with a hairline on top so a
+  /* The offers' tiles: each mark on its own white ground (the setup's sliders, the workshop's board), with a hairline on top so a
      white tile still reads on the white page */
   .logo-tile.light { position: relative; background: #FFFFFF; }
   /* an empty first item as tall as the dark tiles' logo, so a light tile has the same baseline and its row the same height */
@@ -607,34 +675,86 @@
 
   <section class="section" id="offer" aria-labelledby="offer-title">
     <div class="wrap"><div class="sec-grid" id="help">
-      <h2 id="offer-title">What I offer</h2>
+      <h2 id="offer-title">Fixed-price offers</h2>
       <div class="sec-body">
         <div class="offers">
-        <article class="offer" id="talks" aria-labelledby="talks-title">
-          <h3 id="talks-title"><span class="logo-tile light"><img src="/images/brand/talks-tile-36.webp" srcset="/images/brand/talks-tile-36.webp 1x, /images/brand/talks-tile-72.webp 2x" width="36" height="36" alt="" decoding="async"></span>AI-native talks and consulting</h3>
-          <p class="offer-lead">I help engineering teams start building software with coding agents.</p>
-          <p>My talks and workshops go from “what is an LLM?” all the way to AI-native companies, software factories and AgentOS. I also run hands-on training for developers, and I can join a team and set it up in their own repositories: instruction files for the agents, a first spec, a shared knowledge base, review gates, and the security guardrails to run agents safely. I work on-site or remotely.</p>
-          <p class="actions"><!--email_off--><a class="btn" href="mailto:office@ngvoicu.dev?subject=Workshop%20or%20consulting">Email me about a workshop</a><!--/email_off--> <a href="/becoming-an-ai-native-company/">Read the AI-native guide</a></p>
-          <div class="offer-art"><img src="/images/consulting/workshop-800.webp" srcset="/images/consulting/workshop-400.webp 400w, /images/consulting/workshop-800.webp 800w, /images/consulting/workshop-1200.webp 1200w" sizes="(min-width: 77em) 436px, (min-width: 64em) calc((100vw - 360px) / 2), (min-width: 48em) calc((92vw - 40px) / 2), min(20rem, calc(100vw - 2rem))" width="1200" height="900" alt="Gabriel at a whiteboard, running a workshop for a small team of developers" decoding="async"></div>
+        <article class="offer" id="agent-setup" aria-labelledby="setup-title">
+          <div class="offer-head">
+            <span class="old-anchor" id="llm-cost-audit"></span>
+            <h3 id="setup-title"><span class="logo-tile light"><img src="/images/brand/setup-tile.svg" width="36" height="36" alt="" decoding="async"></span>Coding-agent setup</h3>
+            <p class="price"><span class="sr">Price: </span><span class="price-fig">€1,000<svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 14 C 52 8, 118 5, 182 7 S 270 11, 297 8 M 26 19 C 96 14, 180 13, 262 17" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> <span class="price-note">+ VAT, fixed price</span></p>
+            <p class="offer-lead">For a team that pays for coding agents and wants the bill under control.</p>
+            <p class="actions"><!--email_off--><a class="btn" href="mailto:office@ngvoicu.dev?subject=Coding-agent%20setup">Email me about a setup</a> <span class="mail-note">Email only: <a href="mailto:office@ngvoicu.dev?subject=Coding-agent%20setup">office@ngvoicu.dev</a></span><!--/email_off--></p>
+          </div>
+          <div class="offer-body">
+            <p><strong>Who it’s for.</strong> A team that uses Claude Code, Codex, Pi or similar, on API keys or subscriptions.</p>
+            <p><strong>What I do.</strong> Remotely, with your admin:</p>
+            <ul>
+              <li><strong>Provimux:</strong> I install and configure <a href="https://provimux.providers.dev">Provimux</a>, the open-source gateway, for your API keys, with a key per person, fallbacks and cost per person.</li>
+              <li><strong>Pi:</strong> I set up <a href="https://pi-cache-keeper.providers.dev">pi-cache-keeper</a> and <a href="https://github.com/ngvoicu/pi-provimux">pi-provimux</a> where your team uses Pi.</li>
+              <li><strong>Claude Code and Codex:</strong> I set the cache and compaction settings, for example the 1-hour cache and compaction before long breaks.</li>
+              <li><strong>Handover:</strong> I write a short note of what was set and why.</li>
+            </ul>
+            <p><strong>Your keys stay on your machines.</strong> You enter them yourselves, and I never take them away.</p>
+            <p><strong>How long.</strong> Done within 5 working days of the start.</p>
+            <p><strong>Afterwards.</strong> You see the effect in your own provider dashboard. One check-in call after two weeks is included.</p>
+          </div>
         </article>
-        <article class="offer" id="llm-cost-audit" aria-labelledby="audit-title">
-          <h3 id="audit-title"><span class="logo-tile light"><img src="/images/brand/audit-tile.svg" width="36" height="36" alt="" decoding="async"></span>LLM cost audit</h3>
-          <p class="offer-lead">I cut your Claude, OpenAI or Gemini bill.</p>
-          <p>For teams that use coding agents or LLM APIs. I read your usage and your configuration, and look at four things:</p>
-          <ul>
-            <li>Where the tokens go, by model and by route.</li>
-            <li>Whether the prompt cache is really read, and how long it lasts on your routes.</li>
-            <li>Compaction: when a long session is summarized, and what that costs.</li>
-            <li>The model and the route for each job: an API key, a subscription or a gateway.</li>
-          </ul>
-          <p><strong>What you get.</strong> A written report with each change and its saving, measured on your own traffic, and a call to go through it.</p>
-          <p class="price"><span class="sr">Price: </span><span class="price-fig">€1,000<svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 14 C 52 8, 118 5, 182 7 S 270 11, 297 8 M 26 19 C 96 14, 180 13, 262 17" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> <span class="price-note">+ VAT, fixed price</span></p>
-          <p class="actions"><!--email_off--><a class="btn" href="mailto:office@ngvoicu.dev?subject=LLM%20cost%20audit">Email me about an audit</a><!--/email_off--></p>
+        <article class="offer" id="workshop" aria-labelledby="workshop-title">
+          <div class="offer-head">
+            <h3 id="workshop-title"><span class="logo-tile light"><img src="/images/brand/workshop-tile.svg" width="36" height="36" alt="" decoding="async"></span>Workshop</h3>
+            <p class="price"><span class="sr">Price: </span><span class="price-fig">€1,500<svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 14 C 52 8, 118 5, 182 7 S 270 11, 297 8 M 26 19 C 96 14, 180 13, 262 17" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> <span class="price-note">+ VAT, half a day</span></p>
+            <p class="offer-lead">“Running coding agents without bill shock”, for an engineering team.</p>
+            <p class="actions"><!--email_off--><a class="btn" href="mailto:office@ngvoicu.dev?subject=Workshop%3A%20Running%20coding%20agents%20without%20bill%20shock">Email me about the workshop</a> <span class="mail-note">Email only: <a href="mailto:office@ngvoicu.dev?subject=Workshop%3A%20Running%20coding%20agents%20without%20bill%20shock">office@ngvoicu.dev</a></span><!--/email_off--></p>
+          </div>
+          <div class="offer-body">
+            <p><strong>What it covers.</strong></p>
+            <ul>
+              <li>How prompt caches work, and how long they really last per provider and plan, measured on <a href="https://providers.dev">providers.dev</a>.</li>
+              <li>What idle breaks and compaction cost.</li>
+              <li>Choosing models per task.</li>
+              <li>Subscriptions versus API keys.</li>
+              <li>Gateway setup.</li>
+            </ul>
+            <p><strong>Where.</strong> Remote, or in person in Romania.</p>
+            <div class="offer-art"><img src="/images/consulting/workshop-800.webp" srcset="/images/consulting/workshop-400.webp 400w, /images/consulting/workshop-800.webp 800w, /images/consulting/workshop-1200.webp 1200w" sizes="(min-width: 77em) 436px, (min-width: 64em) calc((100vw - 360px) / 2), (min-width: 48em) calc((92vw - 40px) / 2), min(20rem, calc(100vw - 2rem))" width="1200" height="900" alt="Gabriel at a whiteboard, running a workshop for a small team of developers" loading="lazy" decoding="async"></div>
+          </div>
         </article>
         </div>
-        <section class="proof" aria-labelledby="proof-title">
-          <h3 id="proof-title">What the audit rests on</h3>
-          <p class="sec-intro">My open-source work on the same questions.</p>
+        <p class="offers-more">Provimux has support plans of its own: <a href="https://provimux.providers.dev/support/">Provimux support</a>.</p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="proof" aria-labelledby="proof-title">
+    <div class="wrap"><div class="sec-grid">
+      <h2 id="proof-title">What they rest on</h2>
+      <div class="sec-body">
+        <figure class="measure" aria-labelledby="measure-title">
+          <figcaption>
+            <h3 id="measure-title">One real session, measured by us</h3>
+            <p class="sec-intro">642k tokens on Opus 5.5 in Pi, at Anthropic’s list prices, without and with pi-cache-keeper.</p>
+          </figcaption>
+          <div class="m-group">
+            <h4>The next message after an idle hour</h4>
+            <ul class="bars">
+              <li style="--v:.6253"><span class="b-label">Plain Pi<span class="sr">:</span></span> <span class="b-val"><span class="bar" aria-hidden="true"></span><span class="b-fig">$3.21</span></span><span class="sr">. </span><span class="b-note">Its default 5-minute cache. Computed from the measured tokens, not run.</span></li>
+              <li style="--v:1"><span class="b-label">If you ask for the 1-hour cache<span class="sr">:</span></span> <span class="b-val"><span class="bar" aria-hidden="true"></span><span class="b-fig">$5.14</span></span><span class="sr">. </span><span class="b-note">Measured.</span></li>
+              <li class="ours" style="--v:.1023"><span class="b-label">With pi-cache-keeper<span class="sr">:</span></span> <span class="b-val"><span class="bar" aria-hidden="true"></span><span class="b-fig">$0.53</span></span><span class="sr">. </span><span class="b-note">Measured. It compacted 19 s before the cache expired, then came the same message. 84% less than plain Pi, 90% less than the 1-hour cache.</span></li>
+            </ul>
+          </div>
+          <div class="m-group">
+            <h4>Compacting the session</h4>
+            <ul class="bars">
+              <li style="--v:.155"><span class="b-label">Pi’s own compaction<span class="sr">:</span></span> <span class="b-val"><span class="bar" aria-hidden="true"></span><span class="b-fig">$0.796</span></span><span class="sr">. </span><span class="b-note">Measured.</span></li>
+              <li class="ours" style="--v:.0436"><span class="b-label">With pi-cache-keeper<span class="sr">:</span></span> <span class="b-val"><span class="bar" aria-hidden="true"></span><span class="b-fig">$0.224</span></span><span class="sr">. </span><span class="b-note">Measured. 72% less, with 99.7% read from the cache.</span></li>
+            </ul>
+          </div>
+          <p class="m-foot">Measured with pi-cache-keeper 0.11.1 on 30 November 2026. The $3.21 is the same rewrite’s tokens at the 5-minute write price ($5 per million instead of $8), not counting any refreshes Pi’s own idle warming sends in its first 30 minutes. The setup, the raw usage and the arithmetic: <a href="https://github.com/ngvoicu/pi-cache-keeper/blob/main/docs/live-tests.md#measured-by-us">Measured by us</a>.</p>
+        </figure>
+        <section class="proof" aria-labelledby="tools-title">
+          <h3 id="tools-title">My open-source work</h3>
+          <p class="sec-intro">The tools I set up, and where the workshop’s numbers come from.</p>
           <ul class="proof-list">
             <li>
               <p class="proof-name"><span class="logo-tile own"><img src="/images/brand/providers-dev-logo.svg" width="32" height="32" alt="" loading="lazy" decoding="async"></span><a href="https://providers.dev">providers.dev</a></p>
@@ -642,7 +762,7 @@
             </li>
             <li>
               <p class="proof-name"><span class="logo-tile own"><img src="/images/brand/pi-cache-keeper-logo.svg" width="32" height="32" alt="" loading="lazy" decoding="async"></span><a href="https://pi-cache-keeper.providers.dev">pi-cache-keeper</a></p>
-              <p>It makes Pi’s compaction read from the warm cache. Built on Nico Bailon’s pi-cached-compaction. In our run of a 642k-token session, at Anthropic’s list prices, its compaction cost $0.224, against $0.796 for Pi’s own: 72% less.</p>
+              <p>It makes Pi’s compaction read from the warm cache, and compacts just before that cache expires. Built on Nico Bailon’s pi-cached-compaction. The session above is its measurement.</p>
             </li>
             <li>
               <p class="proof-name"><span class="logo-tile own"><img src="/images/brand/provimux-logo.svg" width="32" height="32" alt="" loading="lazy" decoding="async"></span><a href="https://provimux.providers.dev">Provimux</a></p>
@@ -650,6 +770,17 @@
             </li>
           </ul>
         </section>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="talks" aria-labelledby="talks-title">
+    <div class="wrap"><div class="sec-grid">
+      <h2 id="talks-title">Talks and consulting</h2>
+      <div class="sec-body talks">
+        <p class="offer-lead">I help engineering teams start building software with coding agents.</p>
+        <p>My talks and workshops go from “what is an LLM?” all the way to AI-native companies, software factories and AgentOS. I also run hands-on training for developers, and I can join a team and set it up in their own repositories: instruction files for the agents, a first spec, a shared knowledge base, review gates, and the security guardrails to run agents safely. I work on-site or remotely.</p>
+        <p class="actions"><!--email_off--><a class="btn" href="mailto:office@ngvoicu.dev?subject=Talk%20or%20consulting">Email me about a talk or training</a><!--/email_off--> <a href="/becoming-an-ai-native-company/">Read the AI-native guide</a></p>
       </div>
     </div></div>
 
@@ -748,6 +879,11 @@
     </nav>
   </div>
 </footer>
+
+<script>
+  /* The audit's old address still lands on the setup offer (its empty mark is there); the address bar then shows the new one. */
+  if (location.hash === "#llm-cost-audit" && history.replaceState) history.replaceState(null, "", "#agent-setup");
+</script>
 
 <script>
   /* The Forge Play button. The diagram is still until Play is pressed; the trace then adds a class for the

@@ -1,6 +1,6 @@
 # ngvoicu-site
 
-Personal site for **ngvoicu.dev**: Gabriel Voicu, software engineer. The home page, his work, consulting (with the LLM cost audit), an About page,
+Personal site for **ngvoicu.dev**: Gabriel Voicu, software engineer. The home page, his work, consulting (two fixed-price offers, a coding-agent setup and a workshop, then the talks), an About page,
 the writing (articles, the Rust guide and the guide *Becoming an AI Native Company*) and the videos (an index, and a page for each video).
 
 Static, hand-written HTML with inline CSS and a little vanilla JavaScript, no build step,
@@ -12,9 +12,9 @@ the page by `scripts/markdown.py` (run by hand, its output committed: see SEO).
 
 | Path | Page |
 |---|---|
-| `/` | Home, in this order: the intro (the lead and his watercolour portrait, with the shore band along the bottom); Work (Enterprise work, his own company and Open source, in three columns; Open source lists his three tools, then the providers.dev family as a list of its own under its name, its three tools and its benchmark, Team vs Solo: six tools and the benchmark, what he offers today, so the deprecated Pools for CLIProxyAPI is not in it); what colleagues say (three quotes); Consulting (the text beside the workshop painting, a sentence on the LLM cost audit linking `/consulting/#llm-cost-audit`, and a button to `/consulting/`); Writing (the six newest pieces, newest first, in one dated list: a date column, one title link per row, a quiet note after a title whose subject has moved on, such as "deprecated, now part of Provimux", then an "All articles" link); Videos (built the same way: the three videos, newest first, each linking to its own page under `/videos/`, then an "All videos" link) |
+| `/` | Home, in this order: the intro (the lead and his watercolour portrait, with the shore band along the bottom); Work (Enterprise work, his own company and Open source, in three columns; Open source lists his three tools, then the providers.dev family as a list of its own under its name, its three tools and its benchmark, Team vs Solo: six tools and the benchmark, what he offers today, so the deprecated Pools for CLIProxyAPI is not in it); what colleagues say (three quotes); Consulting (the text beside the workshop painting, two sentences on the fixed-price offers linking `/consulting/#agent-setup` and `/consulting/#workshop`, each with its price, and a button to `/consulting/`); Writing (the six newest pieces, newest first, in one dated list: a date column, one title link per row, a quiet note after a title whose subject has moved on, such as "deprecated, now part of Provimux", then an "All articles" link); Videos (built the same way: the three videos, newest first, each linking to its own page under `/videos/`, then an "All videos" link) |
 | `/work/` | Work: Enterprise work (AI agents and application security, five items and "Earlier work"), ZeeSpire (Atlas, Burn The Burnout, InYourMind, and the talks and consulting), and the six open-source tools: Specmint, Kluris and ConsensFlow, then "The providers.dev family" (providers.dev, Provimux, pi-cache-keeper, and last its benchmark, Team vs Solo, beside the six as his open work: he builds the tests and publishes the method and the results; it has no public repository, so its item links its site only, and says only what that site says) with a heading and an intro of its own; last, behind a hairline, Pools for CLIProxyAPI, deprecated and archived: a note at the top of its text says so and that pools are now part of Provimux, with links to the Provimux item and to Pools on provimux.providers.dev; it has no download link. It is in no other list: not on the home page and not in the footer. Every item but "Earlier work" has a watercolour painting |
-| `/consulting/` | Consulting: "What I offer", the two offers side by side (the talks and consulting, `#talks`, and the LLM cost audit, `#llm-cost-audit`, with its fixed price), under them "What the audit rests on" (providers.dev, pi-cache-keeper, Provimux), then the Enhanced Forge Flow |
+| `/consulting/` | Consulting: "Fixed-price offers", the two offers side by side (the coding-agent setup, `#agent-setup`, €1,000 + VAT, and the workshop "Running coding agents without bill shock", `#workshop`, €1,500 + VAT), with one line under them linking Provimux's own support plans; "What they rest on" (`#proof`: our measured session as bars, then providers.dev, pi-cache-keeper and Provimux); "Talks and consulting" (`#talks`), then the Enhanced Forge Flow |
 | `/about/` | About: his portrait, the timeline, teaching and mentoring (with a watercolour painting), what colleagues say (nine quotes) and skills |
 | `/articles/` | Writing: the archive, grouped as guides, building with AI agents, and the Java and Spring archive. Articles only: no videos section |
 | `/articles/<slug>/` | The 19 articles, one folder each, images in the article's own `images/` |
@@ -70,8 +70,9 @@ White paper, a green-black ink and a bottle-green pen, with his handwritten "GV"
   the video index's, small and inside the card's centre square; the site card and the Rust guide's carry his portrait
   instead and no stamp. The small "AI-native talks
   and consulting" tile carries it too, `images/brand/talks-tile-{36,72}.webp` (the stamp in `#0B6B5D` on white, 78% of the tile; the 36 px one
-  drops the thin inner ring, which would smear at that size). The "LLM cost audit" tile beside it is `images/brand/audit-tile.svg`: a euro sign
-  drawn in the same green, in round-capped strokes, on white. Its source is
+  drops the thin inner ring, which would smear at that size). The two fixed-price offers have a tile each, drawn in the same green, in
+  round-capped 3 px strokes, on white: `images/brand/setup-tile.svg` (two sliders, for the coding-agent setup) and
+  `images/brand/workshop-tile.svg` (a board on its stand, for the workshop). The stamp's source is
   `design/logo-v5/S4-ink-stamp.png`. The footer's contact column opens with his full-name signature,
   `images/brand/signature-full-mask.png` and `@2x` (288 × 81 and 576 × 162), a mask trimmed from his drawing, painted in
   ink and linking home.
@@ -170,17 +171,32 @@ review gates, and Kluris under *Update Memory*. It is one `<ol>` on a CSS grid w
 hears only the ordered list: a vertical list below 43.75 em, two rows of five from 43.75 em, one row of ten from
 90 em. Its panel runs edge to edge.
 
-### The offers on `/consulting/`, and the audit's price
+### The offers on `/consulting/`, their prices and what they rest on
 
-"What I offer" puts the two offers on two equal columns and the home quotes' 2.5 rem gap from 48 em; below that they stack,
-with a hairline between them. Each is its tile and name, one lead line (`.offer-lead`), its text and its actions. The
-talks column ends with the workshop painting (no frame, at most 20 rem wide below 48 em). The audit column carries its
-price (`.price`): the figure large, over the home page's yellow hand-drawn underline (the same SVG as under the name),
-with "fixed price" beside it in the quiet colour and a hidden "Price:" before it for screen readers and the markdown
-version. The price is the only figure on the site set that large. Under the two offers, "What the audit rests on": his
-three tools on the home quotes' three equal columns from 64 em, each with its own tile, its name and two or three lines.
-What it says of a tool comes from that tool's README or site: released or measured facts only, and a measurement that
-is someone else's is credited to them.
+"Fixed-price offers" puts the two offers on two equal columns and the home quotes' 2.5 rem gap from 48 em; below that they
+stack, with a hairline between them. Each opens with its head (`.offer-head`): its tile and name, its price, one lead line
+(`.offer-lead`) and its email button, with "Email only" and the address beside it in the quiet colour. Under a hairline come
+its terms (`.offer-body`), each a bold run-in name and a sentence or a list. Where the browser has subgrid the two heads share
+one row, so the two hairlines and the terms start on the same line. The price (`.price`) is the figure large, over the home
+page's yellow hand-drawn underline (the same SVG as under the name), with "+ VAT" and its term beside it in the quiet colour
+and a hidden "Price:" before it for screen readers and the markdown version. The two prices are the only figures on the site
+set that large. The workshop's column ends with the workshop painting (no frame, at most 20 rem wide below 48 em). Under the
+two offers, one quiet line links Provimux's support plans and says nothing more about them: they live on Provimux's site.
+
+An offer says only what the owner has decided: who it is for, what he does, where the keys stay, how long it takes, what is
+included afterwards and the price. No client names, no testimonials, no refund or saving promises. Contact is by email only.
+
+"What they rest on" opens with our measurement as a figure (`.measure`): five costs of one session as bars on **one scale**
+($5.14 is the full width, each bar's `--v` is its cost divided by 5.13787), so a bar's length is its dollars. A hollow bar is
+the cost without pi-cache-keeper, a solid green one the cost with it; the figure stands at the bar's end, and a note under each
+name says whether it was measured or computed. From 48 em a row is the home quotes' three columns: the name and note in the
+first, the bar across the other two. The figures, their wording and the footnote come from pi-cache-keeper's
+`docs/live-tests.md#measured-by-us`, which the figure links: when that section changes, this figure changes with it, the
+`--v` values included. Under it, "My open-source work": his three tools on the home quotes' three equal columns from 64 em,
+each with its own tile, its name and two or three lines. What it says of a tool comes from that tool's README or site:
+released or measured facts only, and a measurement that is someone else's is credited to them.
+
+"Talks and consulting" is one lead line, the text and its actions on the full column, with no price.
 
 ### Motion
 
@@ -200,8 +216,10 @@ deploy, run the check over every page in the sitemap, not only the home page (se
 
 ## Anchors that other sites link to
 
-Keep `id="llm-cost-audit"` on `/consulting/`: the home page, `/work/` and the products' pages link to
-`https://ngvoicu.dev/consulting/#llm-cost-audit`. Keep `id="consulting"` on the home page: the product READMEs and sites link to
+Keep `id="agent-setup"` and `id="workshop"` on `/consulting/`: the home page and `/work/` link to them. Keep
+`id="llm-cost-audit"` there too. The audit is gone, but the providers.dev sites and some READMEs still link
+`https://ngvoicu.dev/consulting/#llm-cost-audit`, so an empty mark with that id sits at the top of the setup offer, and a
+line of script then shows `#agent-setup` in the address bar. `#talks`, `#offer` and `#forge-flow` also still resolve. Keep `id="consulting"` on the home page: the product READMEs and sites link to
 `https://ngvoicu.dev/#consulting`, which lands on its short consulting section (the menu goes to `/consulting/`). `#open-source`, `#specmint`, `#kluris`, `#consensflow`
 and `#work` also still resolve; the home page and `/work/` also carry `#providers-dev`, `#provimux` and `#pi-cache-keeper`. `videos/thumbs/specmint.jpg` and `videos/thumbs/kluris.jpg`
 are hotlinked by the sibling sites (and are the video pages' social images): keep their names and bytes.
@@ -226,8 +244,11 @@ Every rule here applies to every indexable page, so a new page starts from a pag
   and `og:description` and `twitter:description` carry the same text.
 - **Dates.** `datePublished` is the date a piece was first published anywhere, Medium included, not the day it reached
   this site. `dateModified` changes only when the words change.
-- **The offer's structured data.** `/consulting/` carries two `Service` nodes: the consulting as a whole (`#service`)
-  and the audit (`#llm-cost-audit`) with its `Offer` (`price` `1000`, `priceCurrency` `EUR`, and a `priceSpecification` with `valueAddedTaxIncluded` `false`: the price is before VAT, and the page says "+ VAT"). When the price changes, it changes there and in the text.
+- **The offers' structured data.** `/consulting/` carries three `Service` nodes: the consulting as a whole (`#service`),
+  the coding-agent setup (`#agent-setup`) and the workshop (`#workshop`). Each of the last two has an `Offer` (`price` `1000`
+  and `1500`, `priceCurrency` `EUR`, and a `priceSpecification` with `valueAddedTaxIncluded` `false`: the prices are before
+  VAT, and the page says "+ VAT"). When a price changes, it changes there, in the text, on the home page and in the
+  descriptions.
 - **Structured data.** One `Person` (`"@id": "https://ngvoicu.dev/#person"`), defined in full and identically on the home
   page and About. Every other block (articles, videos, breadcrumbs) refers to it by `@id` and does not repeat it. Never
   `LocalBusiness` or `ProfessionalService`, and no `address`, `geo` or `areaServed`.

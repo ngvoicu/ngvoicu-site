@@ -128,7 +128,8 @@ A senior colleague, about the library a colleague and I rewrote
 **My part.** I give them myself, on-site or remotely, and I can join a team and set it up in its own repositories.
 
 - [Consulting](https://ngvoicu.dev/consulting/)
-- [LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit)
+- [Coding-agent setup](https://ngvoicu.dev/consulting/#agent-setup)
+- [Workshop: coding agents without bill shock](https://ngvoicu.dev/consulting/#workshop)
 - [The AI-native guide](https://ngvoicu.dev/becoming-an-ai-native-company/)
 
 ## Open source
@@ -219,7 +220,7 @@ curl -fsSL https://kluris.ngvoicu.dev/install.sh | sh
 
 ### The providers.dev family
 
-A second family, since November 2026, under its own name: the models behind the agents, as each provider and access method really exposes them, tools to use them well, and a benchmark of a chief with workers against one model alone. I use them to cut what teams pay for their models: [the LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit).
+A second family, since November 2026, under its own name: the models behind the agents, as each provider and access method really exposes them, tools to use them well, and a benchmark of a chief with workers against one model alone. I set teams up with them: [the coding-agent setup](https://ngvoicu.dev/consulting/#agent-setup).
 
 #### providers.dev
 

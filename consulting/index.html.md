@@ -1,44 +1,81 @@
 ---
-title: "AI-native consulting and LLM cost audit — Gabriel Voicu"
-description: "I help engineering teams build software with coding agents: talks, workshops and hands-on training. And an LLM cost audit of your bill: €1,000 + VAT, fixed."
+title: "Consulting: coding-agent setup and workshop — Gabriel Voicu"
+description: "Two fixed-price offers for teams that pay for coding agents: a setup with Provimux for €1,000 + VAT, and a half-day workshop on agent costs for €1,500 + VAT."
 canonical: https://ngvoicu.dev/consulting/
 author: Gabriel Voicu
 ---
 
 # Consulting
 
-## What I offer
+## Fixed-price offers
 
-### AI-native talks and consulting
-
-I help engineering teams start building software with coding agents.
-
-My talks and workshops go from “what is an LLM?” all the way to AI-native companies, software factories and AgentOS. I also run hands-on training for developers, and I can join a team and set it up in their own repositories: instruction files for the agents, a first spec, a shared knowledge base, review gates, and the security guardrails to run agents safely. I work on-site or remotely.
-
-[Email me about a workshop](mailto:office@ngvoicu.dev?subject=Workshop%20or%20consulting) [Read the AI-native guide](https://ngvoicu.dev/becoming-an-ai-native-company/)
-
-![Gabriel at a whiteboard, running a workshop for a small team of developers](https://ngvoicu.dev/images/consulting/workshop-800.webp)
-
-### LLM cost audit
-
-I cut your Claude, OpenAI or Gemini bill.
-
-For teams that use coding agents or LLM APIs. I read your usage and your configuration, and look at four things:
-
-- Where the tokens go, by model and by route.
-- Whether the prompt cache is really read, and how long it lasts on your routes.
-- Compaction: when a long session is summarized, and what that costs.
-- The model and the route for each job: an API key, a subscription or a gateway.
-
-**What you get.** A written report with each change and its saving, measured on your own traffic, and a call to go through it.
+### Coding-agent setup
 
 Price: €1,000 + VAT, fixed price
 
-[Email me about an audit](mailto:office@ngvoicu.dev?subject=LLM%20cost%20audit)
+For a team that pays for coding agents and wants the bill under control.
 
-### What the audit rests on
+[Email me about a setup](mailto:office@ngvoicu.dev?subject=Coding-agent%20setup) Email only: [office@ngvoicu.dev](mailto:office@ngvoicu.dev?subject=Coding-agent%20setup)
 
-My open-source work on the same questions.
+**Who it’s for.** A team that uses Claude Code, Codex, Pi or similar, on API keys or subscriptions.
+
+**What I do.** Remotely, with your admin:
+
+- **Provimux:** I install and configure [Provimux](https://provimux.providers.dev), the open-source gateway, for your API keys, with a key per person, fallbacks and cost per person.
+- **Pi:** I set up [pi-cache-keeper](https://pi-cache-keeper.providers.dev) and [pi-provimux](https://github.com/ngvoicu/pi-provimux) where your team uses Pi.
+- **Claude Code and Codex:** I set the cache and compaction settings, for example the 1-hour cache and compaction before long breaks.
+- **Handover:** I write a short note of what was set and why.
+
+**Your keys stay on your machines.** You enter them yourselves, and I never take them away.
+
+**How long.** Done within 5 working days of the start.
+
+**Afterwards.** You see the effect in your own provider dashboard. One check-in call after two weeks is included.
+
+### Workshop
+
+Price: €1,500 + VAT, half a day
+
+“Running coding agents without bill shock”, for an engineering team.
+
+[Email me about the workshop](mailto:office@ngvoicu.dev?subject=Workshop%3A%20Running%20coding%20agents%20without%20bill%20shock) Email only: [office@ngvoicu.dev](mailto:office@ngvoicu.dev?subject=Workshop%3A%20Running%20coding%20agents%20without%20bill%20shock)
+
+**What it covers.**
+
+- How prompt caches work, and how long they really last per provider and plan, measured on [providers.dev](https://providers.dev).
+- What idle breaks and compaction cost.
+- Choosing models per task.
+- Subscriptions versus API keys.
+- Gateway setup.
+
+**Where.** Remote, or in person in Romania.
+
+![Gabriel at a whiteboard, running a workshop for a small team of developers](https://ngvoicu.dev/images/consulting/workshop-800.webp)
+
+Provimux has support plans of its own: [Provimux support](https://provimux.providers.dev/support/).
+
+## What they rest on
+
+### One real session, measured by us
+
+642k tokens on Opus 5.5 in Pi, at Anthropic’s list prices, without and with pi-cache-keeper.
+
+#### The next message after an idle hour
+
+- Plain Pi: $3.21. Its default 5-minute cache. Computed from the measured tokens, not run.
+- If you ask for the 1-hour cache: $5.14. Measured.
+- With pi-cache-keeper: $0.53. Measured. It compacted 19 s before the cache expired, then came the same message. 84% less than plain Pi, 90% less than the 1-hour cache.
+
+#### Compacting the session
+
+- Pi’s own compaction: $0.796. Measured.
+- With pi-cache-keeper: $0.224. Measured. 72% less, with 99.7% read from the cache.
+
+Measured with pi-cache-keeper 0.11.1 on 30 November 2026. The $3.21 is the same rewrite’s tokens at the 5-minute write price ($5 per million instead of $8), not counting any refreshes Pi’s own idle warming sends in its first 30 minutes. The setup, the raw usage and the arithmetic: [Measured by us](https://github.com/ngvoicu/pi-cache-keeper/blob/main/docs/live-tests.md#measured-by-us).
+
+### My open-source work
+
+The tools I set up, and where the workshop’s numbers come from.
 
 - [providers.dev](https://providers.dev)
 
@@ -46,11 +83,19 @@ My open-source work on the same questions.
 
 - [pi-cache-keeper](https://pi-cache-keeper.providers.dev)
 
-  It makes Pi’s compaction read from the warm cache. Built on Nico Bailon’s pi-cached-compaction. In our run of a 642k-token session, at Anthropic’s list prices, its compaction cost $0.224, against $0.796 for Pi’s own: 72% less.
+  It makes Pi’s compaction read from the warm cache, and compacts just before that cache expires. Built on Nico Bailon’s pi-cached-compaction. The session above is its measurement.
 
 - [Provimux](https://provimux.providers.dev)
 
   My self-hosted gateway. It names the account that answered each request, keeps the prompt cache in use, and estimates cost by model and client key.
+
+## Talks and consulting
+
+I help engineering teams start building software with coding agents.
+
+My talks and workshops go from “what is an LLM?” all the way to AI-native companies, software factories and AgentOS. I also run hands-on training for developers, and I can join a team and set it up in their own repositories: instruction files for the agents, a first spec, a shared knowledge base, review gates, and the security guardrails to run agents safely. I work on-site or remotely.
+
+[Email me about a talk or training](mailto:office@ngvoicu.dev?subject=Talk%20or%20consulting) [Read the AI-native guide](https://ngvoicu.dev/becoming-an-ai-native-company/)
 
 ### The Enhanced Forge Flow
 

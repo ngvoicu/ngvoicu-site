@@ -1,6 +1,6 @@
 ---
 title: "Gabriel Voicu — Software engineer building AI agents"
-description: "Gabriel Voicu, software engineer: AI agents for large systems, AI-native consulting, LLM cost audits and open source: ConsensFlow, providers.dev, Provimux."
+description: "Gabriel Voicu, software engineer: AI agents for large systems, AI-native consulting, coding-agent setup and open source: ConsensFlow, providers.dev, Provimux."
 canonical: https://ngvoicu.dev/
 author: Gabriel Voicu
 ---
@@ -31,7 +31,8 @@ My software company, since 2016. We build AI integrations and custom software fo
 - [Burn The Burnout](https://ngvoicu.dev/work/#burn-the-burnout)
 - [InYourMind](https://ngvoicu.dev/work/#inyourmind)
 - [AI-native talks and consulting](https://ngvoicu.dev/consulting/)
-- [LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit)
+- [Coding-agent setup](https://ngvoicu.dev/consulting/#agent-setup)
+- [Workshop: coding agents without bill shock](https://ngvoicu.dev/consulting/#workshop)
 
 ### Open source
 
@@ -66,7 +67,7 @@ Six MIT-licensed tools for AI coding agents and the models behind them, and a be
 
 I help engineering teams start building software with coding agents. My talks and workshops go from “what is an LLM?” all the way to AI-native companies, software factories and AgentOS. I also run hands-on training for developers, and I can join a team and set it up in their own repositories: instruction files for the agents, a first spec, a shared knowledge base, review gates, and the security guardrails to run agents safely. I work on-site or remotely.
 
-I also cut what a team pays for Claude, OpenAI or Gemini: an [LLM cost audit](https://ngvoicu.dev/consulting/#llm-cost-audit), with a written report of each change and its saving, for a fixed €1,000 + VAT.
+Two offers have a fixed price. A [coding-agent setup](https://ngvoicu.dev/consulting/#agent-setup), for a team that pays for coding agents and wants the bill under control: €1,000 + VAT. And a half-day [workshop](https://ngvoicu.dev/consulting/#workshop), “Running coding agents without bill shock”: €1,500 + VAT.
 
 [More about consulting](https://ngvoicu.dev/consulting/)
 

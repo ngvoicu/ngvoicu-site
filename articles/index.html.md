@@ -25,31 +25,37 @@ author: Gabriel Voicu
 
 2026\. Specs, shared knowledge, review, and the proxy my coding agents run through.
 
-1. 4 November 2026
+1. 2 December 2026
+
+   ### [What If $200 a Month Bought $14,000 of API Usage?](https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/)
+
+   Why AI subscriptions should become API plans: one monthly balance, an API key for every tool, published prices for every model, and limits you can see.
+
+2. 4 November 2026
 
    ### [Pools for CLIProxyAPI](https://ngvoicu.dev/articles/cliproxyapi-model-pools/)
 
    **Deprecated and archived.** A free CLIProxyAPI plugin that pooled every Claude, Codex, Devin and API-key account serving the same model under one name, with clean model lists in every tool. Pools are now part of Provimux.
 
-2. 6 July 2026
+3. 6 July 2026
 
    ### [One AI opinion isn't enough](https://ngvoicu.dev/articles/one-ai-opinion-isnt-enough/)
 
    **History.** How ConsensFlow began in July 2026 as a Claude Code plugin and Pi extension for second AI opinions. It is now a desktop app; this article is kept as history.
 
-3. 14 May 2026
+4. 14 May 2026
 
    ### [AI Coding Specs Should Be HTML — Karpathy and Anthropic Agree](https://ngvoicu.dev/articles/specmint-html-specs/)
 
    Karpathy and Anthropic converged on HTML for AI output. Specmint applies it to coding specs: rendered plans with Mermaid diagrams, diffs, and mockups.
 
-4. 20 April 2026
+5. 20 April 2026
 
    ### [The SME your team never had](https://ngvoicu.dev/articles/the-sme-your-team-never-had/)
 
    Kluris is an open-source CLI that turns a folder of markdown into a git-backed knowledge base your AI agents actually read — one shared brain across nine coding agents.
 
-5. 2 March 2026
+6. 2 March 2026
 
    ### [Specmint: Persistent AI Coding Specs That Survive Across Sessions and Tools](https://ngvoicu.dev/articles/specmint-persistent-ai-coding-specs/)
 

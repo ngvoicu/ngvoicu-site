@@ -75,12 +75,12 @@ Two offers have a fixed price. A [coding-agent setup](https://ngvoicu.dev/consul
 
 ## Writing
 
+- December 2026 [What If $200 a Month Bought $14,000 of API Usage?](https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/)
 - November 2026 [Pools for CLIProxyAPI](https://ngvoicu.dev/articles/cliproxyapi-model-pools/) deprecated, now part of Provimux
 - October 2026 [Rust for Java Developers](https://ngvoicu.dev/articles/rust-for-java-developers/)
 - July 2026 [One AI opinion isn't enough](https://ngvoicu.dev/articles/one-ai-opinion-isnt-enough/) about the earlier plugin
 - July 2026 [Becoming an AI Native Company](https://ngvoicu.dev/becoming-an-ai-native-company/)
 - May 2026 [AI Coding Specs Should Be HTML — Karpathy and Anthropic Agree](https://ngvoicu.dev/articles/specmint-html-specs/)
-- April 2026 [The SME your team never had](https://ngvoicu.dev/articles/the-sme-your-team-never-had/)
 
 [All articles](https://ngvoicu.dev/articles/)
 

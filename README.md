@@ -103,6 +103,11 @@ White paper, a green-black ink and a bottle-green pen, with his handwritten "GV"
   (4:3, lazy-loaded, with a `srcset` and `sizes` that match the rendered width), made from the 1600 × 1200 PNGs in `design/consulting/`,
   `design/work/` and `design/about/`. Their white margins melt into the page, so, like the portrait, they take no `border-radius`, clip or `box-shadow`.
   The painting sits in column 3 of the three-column grid, top-aligned with the text's first line (the heading on `/work/`): see Widths.
+  Two articles open with a painting of their own, in the article's `images/` folder: "Pools for CLIProxyAPI" (`streams-{400,800,1200}.webp`)
+  and the essay "What If $200 a Month Bought $14,000 of API Usage?" (`doors-{400,800,1200}.webp`), each with a 1200 × 900 JPEG of the same name
+  for the article's structured data. The generator draws these 3:2 (1536 × 1024), so the source in `design/articles/` is the drawing on a
+  4:3 white sheet, 1600 × 1200, like the others; the WebPs are Lanczos reductions of it at quality 82. In the page it is a plain `<figure>`
+  that fills the text column, after the opening paragraphs and before the first `h2`.
 - **Motto.** "Software Engineer since before AI. AI-Native Now." under the name in the header and under the signature in the footer, verbatim.
 - **Product logos.** Pools for CLIProxyAPI (on `/work/` only), providers.dev, Provimux, pi-cache-keeper and Team vs Solo bring their own rounded tile and fill the
   tile's place (`.logo-tile.own`): `images/brand/{cpa-pools,providers-dev,provimux,pi-cache-keeper,team-vs-solo}-logo.svg`, the last four
@@ -112,10 +117,18 @@ White paper, a green-black ink and a bottle-green pen, with his handwritten "GV"
   The Atlas, Burn The Burnout and InYourMind products (his own company's) have a square tile each, on its own light ground baked into the image
   (`images/brand/{atlas,burn-the-burnout,inyourmind}-tile-{36,72}.webp`), with a hairline round it so a white one reads on the page.
 - **Social cards.** 1200 × 630 RGB PNGs under 300 KB, drawn with Pillow in the site's palette and Figtree, all in
-  `images/brand/`: `og-site.png` (every page but the two guides, the video index and the video pages: the home page, Work,
-  Consulting, About, the Writing index, the 20 articles and `/404.html`), `og-rust-guide.png` (the Rust guide),
-  `og-ai-native-guide.png` (the AI-native guide) and `og-videos-index.png` (the video index). Each video page uses its own
+  `images/brand/`: `og-site.png` (every page but the two guides, the essay with a card of its own, the video index and the
+  video pages: the home page, Work, Consulting, About, the Writing index, 19 of the 20 articles and `/404.html`),
+  `og-rust-guide.png` (the Rust guide), `og-ai-native-guide.png` (the AI-native guide), `og-videos-index.png` (the video
+  index) and `og-api-plan.png` (the essay "What If $200 a Month Bought $14,000 of API Usage?"). Each video page uses its own
   thumbnail (`videos/thumbs/*.jpg`, 1280 × 720) as its social image. Their `og:image:alt` says what the card shows.
+  - **An essay's own card** carries the essay's painting and its real title. `og-api-plan.png` is cut from
+    `design/articles/api-plan-doors-raw.png` in two pieces, set apart so that neither crosses the centre square's edge: the
+    four doors and the gauge inside the square, over the title (Figtree 750, 52 px, three centred lines), the yellow rule
+    and "by Gabriel Voicu · ngvoicu.dev"; the developer with the card whole in the left band; the other cards' yellow wash
+    in the right band. It was laid out as a 1200 × 630 HTML page with the site's own Figtree file and captured in a
+    browser, then saved with each colour channel in steps of 8 (paper kept pure white), which brings the painting's grain
+    under 300 KB.
   - **The layout rule.** Teams, WhatsApp, Slack's compact view and others crop a card to a square or near-square round its
     centre, so everything that must be seen sits inside the centre square, 630 × 630, x 285 to 915: the portrait, the words,
     the rule under the title and the stamp where a card has one. Nothing is cut at x 285 or at x 915: no text and no stamp
@@ -155,6 +168,16 @@ sections open with a "Contents" heading and a plain list of links. The Rust guid
 chapters sit in one block beside Contents, which from 64 em is set a little smaller so the whole list fits in the window,
 and marks the chapter you are reading. Its diagrams, its ownership stepper and its visibility explorer keep their own
 colours (Java blue, Rust orange); everything around them uses the site's tokens.
+
+The essay "What If $200 a Month Bought $14,000 of API Usage?" adds four things of its own to the template, in a block at the end
+of its styles, for an opinion piece to borrow. Its first paragraph is a lead (`p.lead`, the home page's lead size). Its two claims
+carry a yellow marker under the words (the site's yellow, as in a text selection): the bold thesis inside its sentence
+(`strong.claim`), and the bold last line, a paragraph of its own set at the `h2` size (`p.closing`). The rule before the dated
+closing line is a short one on the text's left edge, and that line is small and quiet (`p.colophon`). Its one table
+(`div.tbl.doors`) sits on the panel colour and numbers its rows with a small arched door each, drawn in CSS; a door's colour
+is the billing system behind it (yellow for the API account, green for the ChatGPT plan), which the cell beside it says in
+words. Below 40 em a row of that table becomes two lines beside its door, the connection and then what pays for it, and the
+header reads the same way; the table carries its ARIA roles in the markup because its parts are laid out as blocks there.
 
 A video page (`/videos/<slug>/`) is the same template: the title block with the duration under the byline, then the
 player (`div.ratio`, a `youtube-nocookie` iframe that loads at once), the video's own text, a "Watch on YouTube" link, the author note

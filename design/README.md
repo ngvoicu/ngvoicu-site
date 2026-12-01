@@ -5,7 +5,7 @@ smaller files made from these. Nothing here is linked from a page or listed in t
 
 A file ending in `-raw.png` is the untouched output of the image generator; the file with the same name and no `-raw`
 is that picture after cleaning up. For the watercolour paintings in `consulting/`, `work/` and `about/` that means a
-pure-white border and an exact 1600 × 1200 (the raw files are 1448 × 1086).
+pure-white border and an exact 1600 × 1200 (the raw files are 1448 × 1086). The two in `articles/` are drawn 3:2 (1536 × 1024) and set on the same 4:3 sheet.
 
 ## Status
 
@@ -27,6 +27,8 @@ pure-white border and an exact 1600 × 1200 (the raw files are 1448 × 1086).
 | `sea/pencil-shore.png` | **In use** | The pencil-and-watercolour seashore. Source of the home hero (`images/sea/pencil-shore-800.webp`, `-1600.webp`) and the strip above every footer (`pencil-shore-strip-1200.webp`, `-2400.webp`). |
 | `articles/cliproxyapi-pools-streams.png` | **In use** | Five small streams in different colours run down from separate springs and meet in one calm green pool; ink and watercolour on white, 1600 × 1200. Source of `articles/cliproxyapi-model-pools/images/streams-{400,800,1200}.webp` and `streams.jpg`, the opening picture of "Pools for CLIProxyAPI". |
 | `articles/cliproxyapi-pools-streams-raw.png` | Raw | The untouched generator output (1536 × 1024) of the file above. |
+| `articles/api-plan-doors.png` | **In use** | A developer with a shoulder bag holds up one small green card before four doors (a chat bubble, a terminal prompt, curly braces, a small robot peeking out), each with the same keyhole glowing green, under one round gauge; ink and watercolour on white, 1600 × 1200, the 3:2 drawing centred on the sheet. Source of `articles/what-if-200-a-month-bought-14000-of-api-usage/images/doors-{400,800,1200}.webp` and `doors.jpg`, the opening picture of "What If $200 a Month Bought $14,000 of API Usage?". |
+| `articles/api-plan-doors-raw.png` | Raw | The untouched generator output (1536 × 1024) of the file above. Also the source of the picture on that essay's social card, `images/brand/og-api-plan.png`. |
 | `consulting/workshop-watercolor.png` | **In use** | The workshop painting, 1600 × 1200 on white: Gabriel at a whiteboard, running a workshop for a small team of developers. Source of `images/consulting/workshop-{400,800,1200}.webp`, on the home Consulting section and on `/work/#talks`. |
 | `work/remediation-agents.png` | **In use** | A list of warnings goes to two small robots that patch a page of code, which then passes through a pipeline to a green check mark. Source of `images/work/remediation-agents-{400,800,1200}.webp`, on `/work/#remediation-agents`. |
 | `work/security-sdk.png` | **In use** | A tangle of separate gatekeeper boxes fades away behind a tidy grid of six services, each with the same small shield and lock inside. Source of `images/work/security-sdk-{400,800,1200}.webp`, on `/work/#security`. |

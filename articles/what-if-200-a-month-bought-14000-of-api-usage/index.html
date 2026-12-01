@@ -17,15 +17,15 @@
 <meta property="og:description" content="Why AI subscriptions should become API plans: one monthly balance, an API key for every tool, published prices for every model, and limits you can see.">
 <meta property="og:site_name" content="Gabriel Voicu">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://ngvoicu.dev/images/brand/og-site.png">
+<meta property="og:image" content="https://ngvoicu.dev/images/brand/og-api-plan.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Gabriel Voicu, software engineer">
+<meta property="og:image:alt" content="The essay’s title under an ink-and-watercolour painting: a developer holds up one green card before four doors with matching keyholes, under one gauge">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What If $200 a Month Bought $14,000 of API Usage?">
 <meta name="twitter:description" content="Why AI subscriptions should become API plans: one monthly balance, an API key for every tool, published prices for every model, and limits you can see.">
-<meta name="twitter:image" content="https://ngvoicu.dev/images/brand/og-site.png">
-<meta name="twitter:image:alt" content="Gabriel Voicu, software engineer">
+<meta name="twitter:image" content="https://ngvoicu.dev/images/brand/og-api-plan.png">
+<meta name="twitter:image:alt" content="The essay’s title under an ink-and-watercolour painting: a developer holds up one green card before four doors with matching keyholes, under one gauge">
 
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -35,7 +35,7 @@
 <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "What If $200 a Month Bought $14,000 of API Usage?", "description": "Why AI subscriptions should become API plans: one monthly balance, an API key for every tool, published prices for every model, and limits you can see.", "inLanguage": "en", "image": "https://ngvoicu.dev/images/brand/og-site.png", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/", "author": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}, "publisher": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "What If $200 a Month Bought $14,000 of API Usage?", "description": "Why AI subscriptions should become API plans: one monthly balance, an API key for every tool, published prices for every model, and limits you can see.", "inLanguage": "en", "image": ["https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/images/doors.jpg", "https://ngvoicu.dev/images/brand/og-api-plan.png"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/", "author": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}, "publisher": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ngvoicu.dev/"}, {"@type": "ListItem", "position": 2, "name": "Writing", "item": "https://ngvoicu.dev/articles/"}, {"@type": "ListItem", "position": 3, "name": "What If $200 a Month Bought $14,000 of API Usage?", "item": "https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/"}]}
@@ -365,6 +365,62 @@
   .toc h2 { margin-top: 0; font-size: var(--fs-h3); }
   .toc ol { list-style: none; margin: .75rem 0 0; padding: 0; }
   .toc li + li { margin-top: .375rem; }
+  /* ---------- This essay only ----------
+     The opening paragraph is set as a lead. The essay's two claims carry the yellow marker, the site's one decoration: the bold
+     thesis inside its sentence, and the bold last line, which stands alone and larger. The painting fills the text column.
+     The "three doors" table sits on the panel colour and numbers its rows with a small door each; a door's colour says which
+     billing system is behind it (yellow: the API account, green: the ChatGPT plan), and the cell beside it says so in words. */
+  .body .lead { font-size: var(--fs-lead); line-height: 1.5; letter-spacing: -.005em; }
+  .body .claim, .body .closing strong {
+    padding-inline: .12em; margin-inline: -.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    background: linear-gradient(transparent 58%, color-mix(in srgb, var(--sun) 62%, transparent) 58%, color-mix(in srgb, var(--sun) 62%, transparent) 92%, transparent 92%);
+  }
+  .body .hero { margin-block: 0; }
+  .body .hero img { width: 100%; border-radius: 0; }
+  .body .hero + h2 { margin-top: 1rem; }
+  .body .closing { margin-top: 2.5rem; font-size: var(--fs-h2); line-height: 1.3; letter-spacing: -.015em; text-wrap: balance; }
+  .body .closing strong { font-weight: 700; }
+  /* the rule before the dated line: short, and on the text's left edge at every width (as a grid item a plain hr has no width) */
+  .body hr { width: 4rem; margin-inline: 0; border-top-color: var(--quiet); }
+  .body .colophon { font-size: var(--fs-small); color: var(--quiet); }
+
+  .doors { --bg: var(--panel); margin-block: 1.75rem; padding: .375rem 1.25rem .25rem; border: 1px solid var(--rule); border-radius: 8px; }
+  .doors table { font-size: 1rem; counter-reset: door; }
+  .doors thead th { padding-block: .625rem; font-size: var(--fs-small); font-weight: 600; color: var(--quiet); border-bottom-color: var(--rule); }
+  .doors td { padding-block: 1rem; vertical-align: middle; }
+  .doors tbody tr:last-child td { border-bottom: 0; }
+  .doors tbody tr { position: relative; }
+  .doors td:first-child { width: 46%; padding-left: 2.875rem; font-weight: 600; }
+  .doors td:first-child::before {
+    counter-increment: door; content: counter(door) / "";
+    position: absolute; left: 0; top: 50%; translate: 0 -50%; width: 1.75rem; height: 2.25rem; padding-top: .1875rem;
+    border: 1.5px solid var(--text); border-radius: .875rem .875rem 2px 2px;
+    font: 700 .8125rem/1.6 var(--font); text-align: center; color: var(--text);
+  }
+  /* the door knob */
+  .doors td:first-child::after {
+    content: ""; position: absolute; left: 1.125rem; top: calc(50% + .3125rem); width: .375rem; height: .375rem;
+    border: 1.5px solid var(--text); border-radius: 50%; background: var(--page);
+  }
+  .doors .own td:first-child::before { background: color-mix(in srgb, var(--sun) 55%, var(--page)); }
+  .doors .plan td:first-child::before { background: color-mix(in srgb, var(--accent) 22%, var(--page)); }
+  .doors td code { background: var(--page); }
+  /* On a phone a row is two lines beside its door: the connection, then what pays for it; the header reads the same way.
+     The table keeps its roles in the markup, because its parts are no longer laid out as a table here. */
+  @media (width < 40em) {
+    .doors { padding: .25rem 1rem; }
+    .doors :is(table, thead, tbody, tr, th, td) { display: block; }
+    .doors :is(th, td) { min-width: 0; width: auto; padding: 0; border: 0; }
+    .doors tr { padding: .875rem 0 .875rem 2.625rem; border-bottom: 1px solid var(--rule); }
+    .doors thead tr { padding-block: .625rem; }
+    .doors thead th { padding-block: 0; }
+    .doors th + th { margin-top: .125rem; }
+    .doors tbody tr:last-child { border-bottom: 0; }
+    .doors td:first-child { width: auto; padding-left: 0; }
+    .doors thead th:first-child { color: var(--text); }
+    .doors td + td { margin-top: .1875rem; }
+  }
+  @media print { .body .claim, .body .closing strong { background: none; } }
 </style>
 </head>
 <body>
@@ -407,66 +463,55 @@
 <nav class="toc" aria-labelledby="toc-title">
 <h2 id="toc-title">Contents</h2>
 <ol>
-<li><a href="#even-openai-has-three-doors">Even OpenAI Has Three Doors.</a></li>
-<li><a href="#one-subscription-every-tool">One Subscription. Every Tool.</a></li>
-<li><a href="#just-give-me-an-api-key">Just Give Me an API Key.</a></li>
-<li><a href="#same-model-same-meter">Same Model. Same Meter.</a></li>
-<li><a href="#use-it-or-lose-it-know-what-it-is-worth">Use It or Lose It. Know What It Is Worth.</a></li>
-<li><a href="#let-good-engineering-buy-more-ai">Let Good Engineering Buy More AI.</a></li>
-<li><a href="#keep-the-limits-open-the-tools">Keep the Limits. Open the Tools.</a></li>
+<li><a href="#even-openai-has-three-doors">Even OpenAI has three doors</a></li>
+<li><a href="#one-subscription-every-tool">One subscription, every tool</a></li>
+<li><a href="#just-give-me-an-api-key">Just give me an API key</a></li>
+<li><a href="#same-model-same-meter">Same model, same meter</a></li>
+<li><a href="#let-good-engineering-buy-more-ai">Let good engineering buy more AI</a></li>
+<li><a href="#use-it-or-lose-it-and-know-what-its-worth">Use it or lose it, and know what it’s worth</a></li>
+<li><a href="#keep-the-limits-open-the-tools">Keep the limits, open the tools</a></li>
 </ol>
 </nav>
-<p><em>One monthly balance. API keys for every tool. Published prices. Clear limits. Freedom to choose.</em></p>
-<p>Imagine paying $200 a month and receiving $14,000 in API usage, measured against a public price list.</p>
-<p>Spend it during the month. Unused credit expires. Next month, the balance resets.</p>
-<p>The figures are illustrative. Each provider would need to set an allowance it can sustain. But the proposal is simple: <strong>make the subscription an API plan that works across every compatible tool.</strong></p>
-<h2 id="even-openai-has-three-doors">Even OpenAI Has Three Doors.</h2>
-<p>Take Pi, an AI coding tool. It offers <a href="https://github.com/earendil-works/pi/blob/main/packages/ai/src/providers/openai.ts">OpenAI</a> and <a href="https://github.com/earendil-works/pi/blob/main/packages/ai/src/providers/openai-codex.ts">OpenAI Codex</a>. The OpenAI option then gives you two ways to connect.</p>
-<div class="tbl" tabindex="0" role="region" aria-label="Connections in Pi and what pays for them"><table>
-<thead><tr><th scope="col">Connection in Pi</th><th scope="col">What pays for the usage</th></tr></thead>
-<tbody>
-<tr><td><code>openai</code> + API key</td><td>Your API account, billed separately</td></tr>
-<tr><td><code>openai</code> + Sign in with ChatGPT</td><td>Your eligible ChatGPT plan</td></tr>
-<tr><td><code>openai-codex</code> + Codex sign-in</td><td>Your eligible ChatGPT plan, through the Codex connection</td></tr>
+<p class="lead">Suppose my $200 a month bought $14,000 of API usage, counted against a public price list. I’d spend it during the month, in whatever tool I liked. Anything left would expire, and the next month would start with a full balance.</p>
+<p>The figures are illustrative, and each provider would set its own. The proposal itself is simple: <strong class="claim">make the subscription an API plan that works in every compatible tool.</strong></p>
+<figure class="hero"><img src="images/doors-1200.webp" srcset="images/doors-400.webp 400w, images/doors-800.webp 800w, images/doors-1200.webp 1200w" sizes="(min-width: 64em) 57rem, 100vw" alt="Ink-and-watercolour painting: a developer with a shoulder bag holds up one small green card before a row of four doors, marked with a chat bubble, a terminal prompt, curly braces and a small robot peeking out. Each door has the same keyhole, glowing green, and one round gauge hangs above them." width="1600" height="1200" decoding="async" fetchpriority="high"></figure>
+<h2 id="even-openai-has-three-doors">Even OpenAI has three doors</h2>
+<p>Take Pi, an AI coding tool. Its menu lists <a href="https://github.com/earendil-works/pi/blob/main/packages/ai/src/providers/openai.ts">OpenAI</a> and <a href="https://github.com/earendil-works/pi/blob/main/packages/ai/src/providers/openai-codex.ts">OpenAI Codex</a>, and the OpenAI entry connects in two ways.</p>
+<div class="tbl doors" tabindex="0" role="region" aria-label="Connections in Pi and what pays for them"><table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Connection in Pi</th><th scope="col" role="columnheader">What pays for the usage</th></tr></thead>
+<tbody role="rowgroup">
+<tr class="own" role="row"><td role="cell"><code>openai</code> + API key</td><td role="cell">Your API account, billed separately</td></tr>
+<tr class="plan" role="row"><td role="cell"><code>openai</code> + Sign in with ChatGPT</td><td role="cell">Your eligible ChatGPT plan</td></tr>
+<tr class="plan" role="row"><td role="cell"><code>openai-codex</code> + Codex sign-in</td><td role="cell">Your eligible ChatGPT plan, through the Codex connection</td></tr>
 </tbody>
 </table></div>
-<p><strong>One company. Two menu entries. Three connection paths. Two billing systems.</strong></p>
-<p>OpenAI <a href="https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform">bills API-key usage separately from ChatGPT</a>. The subscription connections use your existing allowance; <a href="https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites">they do not create an extra pool for each app</a>.</p>
-<p>Before I can start, I have to answer a question that should be obvious: <strong>am I using the subscription I already pay for, or paying separately?</strong></p>
-<p>Choosing how to connect an editor should not require a billing tutorial.</p>
-<h2 id="one-subscription-every-tool">One Subscription. Every Tool.</h2>
-<p>Every model request would draw from the same provider balance, whether it came from the official chat app, its coding agent, Pi, or software I built myself.</p>
-<p>The provider gets the monthly payment. I choose the interface that works best for me.</p>
-<p>Changing tools should be as simple as authorizing another client. My subscription should follow me.</p>
-<h2 id="just-give-me-an-api-key">Just Give Me an API Key.</h2>
-<p>For developer tools, I want one connection method: an API key. Create it, add it to Pi or my own agent, and start using the same monthly balance.</p>
-<p>Give each tool its own key, with clear permissions, a spending limit, and easy revocation. Let me see what each key spends.</p>
-<p>OpenAI is already halfway there. With <a href="https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites">Sign in with ChatGPT</a>, a Go, Plus, Pro, or Business plan can pay for a participating app’s requests. On Go, Plus, and Pro, Settings &gt; Usage shows each app’s usage and sets a weekly limit for it, all from one allowance: “An app limit is a cap - not a separate pool of usage.” Now do the same with plain API keys, priced at a published meter.</p>
-<p>Claude’s Pro and Max plans are further away: Anthropic’s Claude Code documentation says subscription sign-in <a href="https://code.claude.com/docs/en/legal-and-compliance#authentication-and-credential-use">“is designed to support ordinary use of Claude Code and other native Anthropic applications”</a>, and that third-party developers may not offer Claude.ai login in their own apps.</p>
-<p>I should not need a separate subscription OAuth route or a second billing account to connect a different tool.</p>
-<p>The subscription determines my allowance. The key grants access to it.</p>
+<p>That’s one company, two menu entries, three ways to connect and two billing systems: OpenAI <a href="https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform">bills API-key usage separately from ChatGPT</a>.</p>
+<p>So before I can start, I have to answer a question that should be obvious: am I using the subscription I already pay for, or paying separately?</p>
+<p>Choosing how to connect an editor shouldn’t require a billing tutorial.</p>
+<h2 id="one-subscription-every-tool">One subscription, every tool</h2>
+<p>Every model request would draw on the same balance, whether it came from the provider’s chat app, its coding agent, Pi, or software I wrote myself.</p>
+<p>The provider still gets the monthly payment. It can still build a great app and give me reasons to choose it. But changing tools should take no more than authorizing another client. My subscription should follow me.</p>
+<h2 id="just-give-me-an-api-key">Just give me an API key</h2>
+<p>For developer tools, I want one way to connect: an API key. I create it, add it to Pi or my own agent, and it spends the same monthly balance. Each tool gets its own key, with clear permissions, a spending limit and easy revocation, and I can see what each key spends.</p>
+<p>OpenAI is already halfway there. With <a href="https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites">Sign in with ChatGPT</a>, a Go, Plus, Pro, or Business plan can pay for a participating app’s requests. On Go, Plus, and Pro, Settings &gt; Usage shows each app’s usage and lets you set a weekly limit for it, all from one allowance: “An app limit is a cap - not a separate pool of usage.” Now do the same with plain API keys, priced at a published meter.</p>
+<p>Claude’s Pro and Max plans are further away. Anthropic’s Claude Code documentation says subscription sign-in <a href="https://code.claude.com/docs/en/legal-and-compliance#authentication-and-credential-use">“is designed to support ordinary use of Claude Code and other native Anthropic applications”</a>, and that third-party developers may not offer Claude.ai login in their own apps.</p>
 <p><a href="https://www.rfc-editor.org/rfc/rfc6749.html">OAuth</a> could draw from the same balance too. I’d rather have a key: one credential type for every tool.</p>
-<p><strong>One documented API. One credential type. One balance.</strong></p>
-<h2 id="same-model-same-meter">Same Model. Same Meter.</h2>
-<p>Publish the price for each model. Show input, output, and cache charges. Give me a live balance and a usage API so my tools can show the same figures.</p>
-<p><a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic’s API pricing</a> already distinguishes ordinary input, output, cache writes, and cache reads. That kind of accounting should carry through the whole subscription.</p>
-<p>The same request should be priced by the same rules regardless of which client sends it. Switching editors should leave my balance and billing setup intact.</p>
-<h2 id="use-it-or-lose-it-know-what-it-is-worth">Use It or Lose It. Know What It Is Worth.</h2>
-<p>Monthly expiry would be part of the deal. I get a generous allowance; the provider gets recurring payments without unused credits accumulating forever.</p>
-<p>Expiry can help the economics, but it does not make any allowance automatically affordable. The exact amount would depend on the provider’s costs and how heavily customers use it.</p>
-<p>A $14,000 balance should mean $14,000 at the published rates, with those rates fixed for the paid billing period. A large credit balance means little if its purchasing power can quietly shrink.</p>
-<h2 id="let-good-engineering-buy-more-ai">Let Good Engineering Buy More AI.</h2>
-<p>A tool that chooses cheaper models where appropriate, sends less unnecessary context, and reuses discounted cached input should make the balance last longer.</p>
-<p>With visible costs, developers could compare workflows by quality and actual consumption. Better context management, caching, and agent coordination would have a measurable reward.</p>
-<p>I should be able to see which decisions saved money and which ones burned through my allowance.</p>
-<h2 id="keep-the-limits-open-the-tools">Keep the Limits. Open the Tools.</h2>
-<p>Providers can still enforce published rate limits and concurrency caps. Those govern how fast I can use the service. The credit balance governs how much usage my plan includes.</p>
-<p>Both should be visible and apply consistently across compatible clients. Providers should explicitly support authorized third-party tools.</p>
-<p>This would still be a quota. It would be one I could understand, measure, and use where I want.</p>
-<p>Build a great app, and give me reasons to choose it. Let the underlying subscription work wherever I do.</p>
-<p><strong>Give me a clear budget. Let me choose how to spend it.</strong></p>
+<h2 id="same-model-same-meter">Same model, same meter</h2>
+<p>Publish the price of each model: input, output and cache. Give me a live balance and a usage API, so my tools can show the same figures the provider does.</p>
+<p><a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic’s API pricing</a> already separates ordinary input, output, cache writes and cache reads. That accounting should carry through the whole subscription, and the same request should cost the same whichever client sends it.</p>
+<h2 id="let-good-engineering-buy-more-ai">Let good engineering buy more AI</h2>
+<p>A tool that picks a cheaper model where one will do, sends less context and reuses discounted cached input should make the balance last longer.</p>
+<p>With the costs visible, I could compare workflows on quality and on what they consume. I could see which decisions saved money and which ones burned through my allowance.</p>
+<h2 id="use-it-or-lose-it-and-know-what-its-worth">Use it or lose it, and know what it’s worth</h2>
+<p>Monthly expiry is part of the deal. I get a generous allowance, and the provider gets recurring payments without unused credit piling up forever.</p>
+<p>Expiry helps the economics, but it won’t make every allowance affordable. The real figure depends on the provider’s costs and on how heavily customers use it.</p>
+<p>Whatever the figure, $14,000 should mean $14,000 at the published rates, with those rates fixed for the period I’ve paid for. A large balance means little if its purchasing power can quietly shrink.</p>
+<h2 id="keep-the-limits-open-the-tools">Keep the limits, open the tools</h2>
+<p>Providers can still enforce published rate limits and concurrency caps. Those govern how fast I can use the service; the balance governs how much. Both should be visible, both should apply the same way in every compatible client, and third-party tools should be explicitly supported.</p>
+<p>This would still be a quota. It would be one I could understand, measure and use where I want.</p>
+<p class="closing"><strong>Give me a clear budget. Let me choose how to spend it.</strong></p>
 <hr>
-<p><em>2 December 2026. I build Pi extensions and <a href="https://providers.dev">providers.dev</a>, which measures what each route really costs.</em></p>
+<p class="colophon"><em><time datetime="2026-12-02">2 December 2026</time>. I build Pi extensions and <a href="https://providers.dev">providers.dev</a>, which measures what each route really costs.</em></p>
       </div>
 
       <aside class="author" aria-label="About the author">

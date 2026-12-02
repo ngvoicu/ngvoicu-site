@@ -23,15 +23,15 @@ Take Pi, an AI coding tool. Its menu lists [OpenAI](https://github.com/earendil-
 
 | Connection in Pi | What pays for the usage |
 |---|---|
-| `openai` + API key | Your API account, billed separately |
+| `openai` + API key | Your API account, using credits if available |
 | `openai` + Sign in with ChatGPT | Your eligible ChatGPT plan |
 | `openai-codex` + Codex sign-in | Your eligible ChatGPT plan, through the Codex connection |
 
-That’s one company, two menu entries, three ways to connect and two billing systems: OpenAI [bills API-key usage separately from ChatGPT](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform).
+That’s one company, two menu entries, three ways to connect and [two billing systems](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform). Before I run anything in Pi, I want to know which balance it’ll use. Choosing how to connect an editor shouldn’t require a billing tutorial.
 
-So before I can start, I have to answer a question that should be obvious: am I using the subscription I already pay for, or paying separately?
+Both companies already offer a version of the monthly credit idea. Eligible [ChatGPT Pro $200 subscribers](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions) can claim $200 in API credits per full billing cycle, and [Claude Ultra subscribers](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers) can claim $200 too. In both cases, the credits go into a linked API account and expire at the end of the billing cycle.
 
-Choosing how to connect an editor shouldn’t require a billing tutorial.
+I can use those credits to run an agent I write myself. I can’t draw from that same balance in ChatGPT, Codex, Claude or interactive Claude Code. I’d like to move between those tools and my own without switching budgets.
 
 ## One subscription, every tool
 
@@ -43,9 +43,9 @@ The provider still gets the monthly payment. It can still build a great app and 
 
 For developer tools, I want one way to connect: an API key. I create it, add it to Pi or my own agent, and it spends the same monthly balance. Each tool gets its own key, with clear permissions, a spending limit and easy revocation, and I can see what each key spends.
 
-OpenAI is already halfway there. With [Sign in with ChatGPT](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites), a Go, Plus, Pro, or Business plan can pay for a participating app’s requests. On Go, Plus, and Pro, Settings \> Usage shows each app’s usage and lets you set a weekly limit for it, all from one allowance: “An app limit is a cap - not a separate pool of usage.” Now do the same with plain API keys, priced at a published meter.
+OpenAI already lets participating apps draw from an eligible plan’s allowance through [Sign in with ChatGPT](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites). For Go, Plus and Pro, I can see what each app uses and give it a weekly cap. I’d like the same controls for API keys, with public prices so I know what each request costs.
 
-Claude’s Pro and Max plans are further away. Anthropic’s Claude Code documentation says subscription sign-in [“is designed to support ordinary use of Claude Code and other native Anthropic applications”](https://code.claude.com/docs/en/legal-and-compliance#authentication-and-credential-use), and that third-party developers may not offer Claude.ai login in their own apps.
+Anthropic takes a different approach. It [doesn’t let third-party developers offer Claude.ai sign-in in their own apps](https://code.claude.com/docs/en/legal-and-compliance#authentication-and-credential-use) and directs them to API keys instead. Those apps can use the Claude API credits, but that still leaves me with a separate allowance for Claude Code.
 
 [OAuth](https://www.rfc-editor.org/rfc/rfc6749.html) could draw from the same balance too. I’d rather have a key: one credential type for every tool.
 

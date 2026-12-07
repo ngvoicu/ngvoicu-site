@@ -235,14 +235,14 @@ A second family, since November 2026, under its own name: the models behind the 
 - groundtruth, which measures how long prompt caches really live and how large the limits really are, per endpoint, model and route. A subscription login is measured first through the vendor’s own client (Claude Code, Codex CLI, Devin CLI, Muse Code), driven as its user drives it, and a gateway as a coding agent meets it: Pi through Provimux, with the account that answered each request. Each measurement names the client that sent it, and each cache evaluation counts by groundtruth’s published counting rules.
 - Each provider’s model list as the vendor itself gives it to a signed-in account, read every day.
 - Prices: list prices only, each the one in effect when the data was published, with the dated changes that come next. A subscription entry shows the API list price of the same model.
-- The site and the API: a page for every model, provider and entry, and a read-only JSON API with no key, one contract every object keeps, an OpenAPI document and versions. `/api/v1/pi-providers` says which providers.dev provider each of Pi’s providers is, with an API key and with a login.
+- The site and the API: a page for every model, provider and entry, and a read-only JSON API with no key, one contract every object keeps, an OpenAPI document and versions. `/api/v2/meta` (under `directory.pi_routes`) says which providers.dev provider each of Pi’s providers is, with an API key and with a login.
 
 **Stack:** TypeScript and Astro on Cloudflare Workers, the pages built at deploy. groundtruth is TypeScript on Node, with no runtime dependencies, and Python to drive the vendors’ clients.
 
 **Try the API:**
 
 ```
-curl https://providers.dev/api/v1/models/anthropic/claude-opus-5-5
+curl https://providers.dev/api/v2/entries/anthropic/claude-opus-5-5
 ```
 
 - [providers.dev](https://providers.dev)
@@ -260,7 +260,7 @@ curl https://providers.dev/api/v1/models/anthropic/claude-opus-5-5
 
 - Virtual models: a model name you set, on every account that can serve the model, made in one save, and the switch “Serve only virtual models”, which serves nothing else.
 - The console’s own pages: Accounts (every API key and login, and whether it works now), Models (every name, the accounts behind it in the order they are tried, their cooldowns), Savings (cost estimates by provider, model and client key, and what prompt caching was worth) and Restarts (what a stop or an upgrade does to the answers in flight).
-- Who answered: every response names its account (an API key or a login, the provider and host) and, where Provimux can map the request it sent, the providers.dev entry of the model that answered. The model list names the accounts behind each model, in the order they are tried, and with `?include=figures` gives tools the published prices and cache lifetimes of what answered.
+- Who answered: every response names its account (an API key or a login, the provider and host) and, where Provimux can map the request it sent, the providers.dev entry of the model that answered. With `X-Provimux-Protocol: 3`, the model list names the accounts behind each model in the order they are tried and maps them to their providers.dev entries so tools read the published prices and cache lifetimes of what answered.
 - Fallbacks that come back: an overloaded Anthropic or OpenAI key gets one more try before the request moves down your list, and a conversation that fell back returns to its first account by itself, after a time you set on the console’s Routing page.
 - Restarts: a stop, a restart or an upgrade lets the answers in flight finish and, with session affinity on, conversations go back to the account whose cache holds them.
 - The right limits: models you declare under an API key report their real context window and output limit, and a name that several accounts serve reports the smallest of their limits.

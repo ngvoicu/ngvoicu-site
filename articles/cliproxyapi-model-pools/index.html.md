@@ -1,17 +1,17 @@
 ---
 title: "Pools for CLIProxyAPI: one model, every subscription"
-description: "A CLIProxyAPI plugin, now deprecated, that pooled every account serving the same model under one name. Pools are now part of Provimux; kept as history."
+description: "A deprecated CLIProxyAPI plugin that pooled every account serving the same model under one name. Now part of Provimux as virtual models; kept as history."
 canonical: https://ngvoicu.dev/articles/cliproxyapi-model-pools/
 author: Gabriel Voicu
 published: 2026-11-04
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 # Pools for CLIProxyAPI
 
-By Gabriel Voicu, published 4 November 2026, updated 25 November 2026
+By Gabriel Voicu, published 4 November 2026, updated 7 December 2026
 
-**This plugin is deprecated and archived:** no further releases. Pools are now part of [Provimux](https://provimux.providers.dev/#pools): a pool there is one name of your own on every account that can serve a model, made on the console’s Models page, and the switch “Serve only my names” takes the place of the plugin’s Pools only switch. The article is kept as it was written.
+**This plugin is deprecated and archived:** no further releases. What it did is now part of [Provimux](https://provimux.providers.dev/#virtual-models) as virtual models: a model name you set on every account that can serve a model, made on the console’s Models page, and the switch “Serve only virtual models” takes the place of the plugin’s Pools only switch. The article is kept as it was written.
 
 I pay for more AI than I like to admit: two Claude subscriptions, a ChatGPT plan for Codex, Devin, a couple of Anthropic API keys and some OpenRouter credit. All of it runs behind CLIProxyAPI on my laptop. This is about the small plugin I wrote so that one model, coming from all those places, behaves like one model.
 

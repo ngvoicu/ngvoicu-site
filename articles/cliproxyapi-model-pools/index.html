@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pools for CLIProxyAPI: one model, every subscription</title>
-<meta name="description" content="A CLIProxyAPI plugin, now deprecated, that pooled every account serving the same model under one name. Pools are now part of Provimux; kept as history.">
+<meta name="description" content="A deprecated CLIProxyAPI plugin that pooled every account serving the same model under one name. Now part of Provimux as virtual models; kept as history.">
 <meta name="author" content="Gabriel Voicu">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://ngvoicu.dev/articles/cliproxyapi-model-pools/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ngvoicu.dev/articles/cliproxyapi-model-pools/">
 <meta property="og:title" content="Pools for CLIProxyAPI: one model, every subscription">
-<meta property="og:description" content="A CLIProxyAPI plugin, now deprecated, that pooled every account serving the same model under one name. Pools are now part of Provimux; kept as history.">
+<meta property="og:description" content="A deprecated CLIProxyAPI plugin that pooled every account serving the same model under one name. Now part of Provimux as virtual models; kept as history.">
 <meta property="og:site_name" content="Gabriel Voicu">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://ngvoicu.dev/images/brand/og-site.png">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Gabriel Voicu, software engineer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pools for CLIProxyAPI: one model, every subscription">
-<meta name="twitter:description" content="A CLIProxyAPI plugin, now deprecated, that pooled every account serving the same model under one name. Pools are now part of Provimux; kept as history.">
+<meta name="twitter:description" content="A deprecated CLIProxyAPI plugin that pooled every account serving the same model under one name. Now part of Provimux as virtual models; kept as history.">
 <meta name="twitter:image" content="https://ngvoicu.dev/images/brand/og-site.png">
 <meta name="twitter:image:alt" content="Gabriel Voicu, software engineer">
 
@@ -35,7 +35,7 @@
 <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Pools for CLIProxyAPI: one model, every subscription", "description": "A CLIProxyAPI plugin, now deprecated, that pooled every account serving the same model under one name. Pools are now part of Provimux; kept as history.", "inLanguage": "en", "image": ["https://ngvoicu.dev/articles/cliproxyapi-model-pools/images/streams.jpg", "https://ngvoicu.dev/articles/cliproxyapi-model-pools/images/pools-page.jpg"], "datePublished": "2026-11-04", "dateModified": "2026-11-25", "mainEntityOfPage": "https://ngvoicu.dev/articles/cliproxyapi-model-pools/", "keywords": "CLIProxyAPI, CLIProxyAPI plugin, model pools, model aliases, Claude Code subscription, Codex, Devin, OpenRouter, AI proxy", "author": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}, "publisher": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}, "about": {"@type": "SoftwareApplication", "name": "Pools and Aliases for CLIProxyAPI", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS, Linux, Windows", "license": "https://opensource.org/licenses/MIT", "url": "https://github.com/ngvoicu/cpa-pools-and-aliases", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "Pools for CLIProxyAPI: one model, every subscription", "description": "A deprecated CLIProxyAPI plugin that pooled every account serving the same model under one name. Now part of Provimux as virtual models; kept as history.", "inLanguage": "en", "image": ["https://ngvoicu.dev/articles/cliproxyapi-model-pools/images/streams.jpg", "https://ngvoicu.dev/articles/cliproxyapi-model-pools/images/pools-page.jpg"], "datePublished": "2026-11-04", "dateModified": "2026-12-07", "mainEntityOfPage": "https://ngvoicu.dev/articles/cliproxyapi-model-pools/", "keywords": "CLIProxyAPI, CLIProxyAPI plugin, model pools, model aliases, Claude Code subscription, Codex, Devin, OpenRouter, AI proxy", "author": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}, "publisher": {"@type": "Person", "@id": "https://ngvoicu.dev/#person", "name": "Gabriel Voicu", "url": "https://ngvoicu.dev/"}, "about": {"@type": "SoftwareApplication", "name": "Pools and Aliases for CLIProxyAPI", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS, Linux, Windows", "license": "https://opensource.org/licenses/MIT", "url": "https://github.com/ngvoicu/cpa-pools-and-aliases", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ngvoicu.dev/"}, {"@type": "ListItem", "position": 2, "name": "Writing", "item": "https://ngvoicu.dev/articles/"}, {"@type": "ListItem", "position": 3, "name": "Pools for CLIProxyAPI", "item": "https://ngvoicu.dev/articles/cliproxyapi-model-pools/"}]}
@@ -420,7 +420,7 @@
           </ol>
         </nav>
         <h1>Pools for CLIProxyAPI</h1>
-        <p class="dateline">By Gabriel Voicu, published <time datetime="2026-11-04">4 November 2026</time>, updated <time datetime="2026-11-25">25 November 2026</time></p>
+        <p class="dateline">By Gabriel Voicu, published <time datetime="2026-11-04">4 November 2026</time>, updated <time datetime="2026-12-07">7 December 2026</time></p>
       </header>
 
       <div class="body">
@@ -436,7 +436,7 @@
 <li><a href="#get-it">Get it</a></li>
 </ol>
 </nav>
-<p class="note"><strong>This plugin is deprecated and archived:</strong> no further releases. Pools are now part of <a href="https://provimux.providers.dev/#pools">Provimux</a>: a pool there is one name of your own on every account that can serve a model, made on the console’s Models page, and the switch “Serve only my names” takes the place of the plugin’s Pools only switch. The article is kept as it was written.</p>
+<p class="note"><strong>This plugin is deprecated and archived:</strong> no further releases. What it did is now part of <a href="https://provimux.providers.dev/#virtual-models">Provimux</a> as virtual models: a model name you set on every account that can serve a model, made on the console’s Models page, and the switch “Serve only virtual models” takes the place of the plugin’s Pools only switch. The article is kept as it was written.</p>
 <p>I pay for more AI than I like to admit: two Claude subscriptions, a ChatGPT plan for Codex, Devin, a couple of Anthropic API keys and some OpenRouter credit. All of it runs behind CLIProxyAPI on my laptop. This is about the small plugin I wrote so that one model, coming from all those places, behaves like one model.</p>
 <figure><img src="images/streams-1200.webp" srcset="images/streams-400.webp 400w, images/streams-800.webp 800w, images/streams-1200.webp 1200w" sizes="(min-width: 64em) 52rem, 100vw" alt="Ink-and-watercolour painting: five small streams in different colours run down from separate springs among rocks and flow into one calm green pool." width="1600" height="1200" decoding="async"></figure>
 <h2 id="what-cliproxyapi-is">What CLIProxyAPI is</h2>

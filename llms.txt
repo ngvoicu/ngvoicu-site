@@ -35,7 +35,7 @@ Contact: office@ngvoicu.dev
 ## Building with AI agents
 
 - [What If $200 a Month Bought $14,000 of API Usage?](https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/index.html.md): Why AI subscriptions should become API plans: one monthly balance, an API key for every tool, published prices for every model, and limits you can see.
-- [Pools for CLIProxyAPI](https://ngvoicu.dev/articles/cliproxyapi-model-pools/index.html.md): A CLIProxyAPI plugin, now deprecated, that pooled every account serving the same model under one name. Pools are now part of Provimux; kept as history.
+- [Pools for CLIProxyAPI](https://ngvoicu.dev/articles/cliproxyapi-model-pools/index.html.md): A deprecated CLIProxyAPI plugin that pooled every account serving the same model under one name. Now part of Provimux as virtual models; kept as history.
 - [One AI opinion isn't enough](https://ngvoicu.dev/articles/one-ai-opinion-isnt-enough/index.html.md): How ConsensFlow began in July 2026 as a Claude Code plugin and Pi extension for second AI opinions. It is now a desktop app; this article is kept as history.
 - [AI Coding Specs Should Be HTML — Karpathy and Anthropic Agree](https://ngvoicu.dev/articles/specmint-html-specs/index.html.md): Karpathy and Anthropic converged on HTML for AI output. Specmint applies it to coding specs: rendered plans with Mermaid diagrams, diffs, and mockups.
 - [The SME your team never had](https://ngvoicu.dev/articles/the-sme-your-team-never-had/index.html.md): Kluris is an open-source CLI that turns a folder of markdown into a git-backed knowledge base your AI agents read: one shared brain across eight tools.

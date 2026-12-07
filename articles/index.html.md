@@ -35,7 +35,7 @@ author: Gabriel Voicu
 
    ### [Pools for CLIProxyAPI](https://ngvoicu.dev/articles/cliproxyapi-model-pools/)
 
-   **Deprecated and archived.** A free CLIProxyAPI plugin that pooled every Claude, Codex, Devin and API-key account serving the same model under one name, with clean model lists in every tool. Pools are now part of Provimux.
+   **Deprecated and archived.** A free CLIProxyAPI plugin that pooled every Claude, Codex, Devin and API-key account serving the same model under one name, with clean model lists in every tool. What it did is now part of Provimux as virtual models.
 
 3. 6 July 2026
 

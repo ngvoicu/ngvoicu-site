@@ -258,7 +258,7 @@ curl https://providers.dev/api/v1/models/anthropic/claude-opus-5-5
 
 **My part.** I build it, as my distribution of [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI):
 
-- Pools: one name of your own on every account that can serve a model, made in one save, and the switch “Serve only my names”, which serves only the names you chose.
+- Virtual models: a model name you set, on every account that can serve the model, made in one save, and the switch “Serve only virtual models”, which serves nothing else.
 - The console’s own pages: Accounts (every API key and login, and whether it works now), Models (every name, the accounts behind it in the order they are tried, their cooldowns), Savings (cost estimates by provider, model and client key, and what prompt caching was worth) and Restarts (what a stop or an upgrade does to the answers in flight).
 - Who answered: every response names its account (an API key or a login, the provider and host) and, where Provimux can map the request it sent, the providers.dev entry of the model that answered. The model list names the accounts behind each model, in the order they are tried, and with `?include=figures` gives tools the published prices and cache lifetimes of what answered.
 - Fallbacks that come back: an overloaded Anthropic or OpenAI key gets one more try before the request moves down your list, and a conversation that fell back returns to its first account by itself, after a time you set on the console’s Routing page.
@@ -346,7 +346,7 @@ pi install npm:pi-cache-keeper
 
 ![Five windows, each holding a key, send lines into one round green pool, and one line runs on to a laptop where a robot works; a person guides the last line into the pool](https://ngvoicu.dev/images/work/cpa-pools-800.webp)
 
-**Deprecated and archived:** no further releases. Pools are now part of [Provimux](https://ngvoicu.dev/work/#provimux), above: a pool there is one name of your own on every account that can serve a model, made on the console’s Models page, and the switch “Serve only my names” takes the place of the plugin’s pools-only view. See [Pools on provimux.providers.dev](https://provimux.providers.dev/#pools). The plugin stays here as the place where pools began.
+**Deprecated and archived:** no further releases. What it did is now part of [Provimux](https://ngvoicu.dev/work/#provimux), above, as virtual models: a model name you set on every account that can serve a model, made on the console’s Models page, and the switch “Serve only virtual models” takes the place of the plugin’s pools-only view. See [Virtual models on provimux.providers.dev](https://provimux.providers.dev/#virtual-models). The plugin stays here as the place where virtual models began.
 
 **What it is.** A plugin for [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), the open-source proxy that serves your AI subscriptions and API keys as one local API. Every provider names the same model differently, so the same model from different accounts never shares the load. The plugin adds a Pools page to the proxy’s console: pick a model, and every account and key that serves it joins one pool under the model’s plain name. New accounts join on their own, and model lists drop provider labels such as “(Devin)”.
 

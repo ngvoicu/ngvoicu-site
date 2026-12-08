@@ -20,9 +20,9 @@ Contact: office@ngvoicu.dev
 - [ConsensFlow](https://consensflow.ngvoicu.dev/): A desktop app that runs a software factory on your project: a Chief of Staff plans the work on a board, and a staff in nine roles takes the tasks in Claude Code, Codex, Pi, Devin or Muse Code. Mac and Windows, MIT.
 - [Kluris](https://kluris.ngvoicu.dev/): Shared, human-curated, git-backed knowledge brains for AI agents, kept in sync across a team.
 - [Specmint](https://specmint.ngvoicu.dev/): Spec-driven development for AI coding agents: durable, resumable specs for Claude Code, Cursor, Codex and Gemini CLI.
-- [providers.dev](https://providers.dev/): Context, output, pricing and prompt caching by model, provider and access method.
+- [providers.dev](https://providers.dev/): Context, output, pricing and prompt caching by model, provider and access method, with a [prompt cache calculator](https://providers.dev/calculator/).
 - [Provimux](https://provimux.providers.dev/): A self-hosted AI gateway: one OpenAI-, Claude- and Gemini-compatible endpoint for your API keys and accounts.
-- [pi-provimux](https://github.com/ngvoicu/pi-provimux): Use your AI API keys in Pi through Provimux or CLIProxyAPI.
+- [pi-provimux](https://github.com/ngvoicu/pi-provimux): Use your AI API keys in Pi through Provimux.
 - [pi-cache-keeper](https://pi-cache-keeper.providers.dev/): Summarize long Pi chats for less.
 - [Team vs Solo](https://teamvssolo.providers.dev/): A benchmark of coding models by providers.dev: the same written request goes to one model alone and to a chief model with workers. Hidden checks score what each built, and each run is measured on its price and its time.
 - [GitHub: ngvoicu](https://github.com/ngvoicu): The repositories.

@@ -28,7 +28,8 @@ the page by `scripts/markdown.py` (run by hand, its output committed: see SEO).
 | `<page>/index.html.md` | The markdown version of each page in the sitemap, written by `scripts/markdown.py` (see SEO) |
 | `/llms.txt` | The site for AI agents, in the llms.txt format: who he is, every page in the sitemap with a link to its markdown version, the open-source tools' sites (see SEO) |
 | `scripts/markdown.py` | Writes and checks the markdown versions (Python 3, standard library only) |
-| `scripts/terms.sh` | Checks for retired Provimux terms across the site, including a self-test of its patterns |
+| `scripts/terms.sh` | Checks for retired Provimux terms, retired protocol/API paths and deleted doc links across the site, including a self-test of its patterns |
+| `.github/workflows/check.yml` | Read-only GitHub Actions workflow running `scripts/markdown.py --check` and `scripts/terms.sh` on push and pull request |
 | `design/` | Source artwork and options, not linked, not indexed |
 
 Assets: `fonts/` (the font files and their licences), `images/brand/` (the header's ink stamp, the footer's
@@ -215,7 +216,7 @@ included afterwards and the price. No client names, no testimonials, no refund o
 the cost without pi-cache-keeper, a solid green one the cost with it; the figure stands at the bar's end, and a note under each
 name says whether it was measured or computed. From 48 em a row is the home quotes' three columns: the name and note in the
 first, the bar across the other two. The figures, their wording and the footnote come from pi-cache-keeper's
-`docs/live-tests.md#measured-by-us`, which the figure links: when that section changes, this figure changes with it, the
+[`docs/reference.md#measured-costs`](https://github.com/ngvoicu/pi-cache-keeper/blob/main/docs/reference.md#measured-costs), which the figure links: when that section changes, this figure changes with it, the
 `--v` values included. Under it, "My open-source work": his three tools on the home quotes' three equal columns from 64 em,
 each with its own tile, its name and two or three lines. What it says of a tool comes from that tool's README or site:
 released or measured facts only, and a measurement that is someone else's is credited to them.

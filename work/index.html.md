@@ -246,6 +246,7 @@ curl https://providers.dev/api/v2/entries/anthropic/claude-opus-5-5
 ```
 
 - [providers.dev](https://providers.dev)
+- [Prompt cache calculator](https://providers.dev/calculator/)
 - [The API](https://providers.dev/docs/api/)
 - [Source on GitHub](https://github.com/ngvoicu/providers.dev)
 - [groundtruth on GitHub](https://github.com/ngvoicu/groundtruth)
@@ -267,7 +268,7 @@ curl https://providers.dev/api/v2/entries/anthropic/claude-opus-5-5
 - Live model lists: your API keys and the Claude, Codex, Meta and Devin logins serve what their own accounts list, kept up to date by themselves, so retired models go and new ones appear the day they are listed.
 - The prompt cache kept in use: on OpenRouter, cache markers and one upstream per conversation, with each model’s real limits and reasoning levels; on OpenAI keys, the caller’s longer cache lifetime; on a Codex WebSocket, no double bill for a replay.
 - Devin: each model’s real output limit, and a quota pause on the one model that ran out, not on the whole login.
-- pi-provimux, its Pi extension, which brings your API keys into Pi through Provimux or CLIProxyAPI: each model in Pi’s `/model` says which accounts serve it, the footer names the service that answered, and pi-cache-keeper gets the published prices and cache lifetimes of what answered. `/provimux-route` shows which account a conversation is on and moves it back to a free first route. Claude models go in Claude’s own format, which brings Anthropic’s 1-hour cache.
+- pi-provimux, its Pi extension, which brings your API keys into Pi through Provimux: each model in Pi’s `/model` says which accounts serve it, the footer names the service that answered, and pi-cache-keeper gets the published prices and cache lifetimes of what answered. `/provimux-route` shows which account a conversation is on and moves it back to a free first route. Claude models go in Claude’s own format, which brings Anthropic’s 1-hour cache.
 
 **Stack:** Go, with a React and TypeScript console. Runs on macOS, Linux, Windows and FreeBSD, and in Docker.
 
@@ -299,18 +300,17 @@ brew services start provimux
 
 ![A long scroll from a robot’s terminal runs through a warm, glowing jar of rolled pages, and robot hands fold its end into one short card; an hourglass runs low, a small robot tends the flame under the jar, and a person walks off with a coffee mug](https://ngvoicu.dev/images/work/pi-cache-keeper-800.webp)
 
-**What it is.** Summarize long Pi chats for less. When a Pi chat gets long, Pi replaces older messages with a summary, written at the full input price. pi-cache-keeper writes that summary from the cache the session already built, which the provider reads at its cache-read price: when the context gets full, and just before the cache expires when you step away, so your next message carries the summary instead of paying to write the whole session again. In our run of a 642k-token Opus 5.5 session, at Anthropic’s list prices, compacting 19 s before the cache expired cost $0.224, with 99.7% read from the cache, against $0.796 for Pi’s own compaction: 72% less. After an idle hour, compacting and the next message cost $0.53, against $3.21 (computed from the measured tokens) for that message once the cache had expired with plain Pi’s default 5-minute cache (84% less), or $5.14 if you ask for the 1-hour cache (90% less). Two extras stay off until you turn them on: keeping the cache warm through a break, and a model you pick to write the summary when the cache is cold. The summarizer gets the tool output the model saw, past Pi’s usual 2,000-character cut (through pi-claude-bridge, a tool result over about 50 KB is a 2 KB preview), and the footer shows how long the cache stays warm and the price. What Pi doesn’t know about a model, it fills in from providers.dev.
+**What it is.** Summarize long Pi chats for less. When a Pi chat gets long, Pi replaces older messages with a summary, written at the full input price. pi-cache-keeper writes that summary from the cache the session already built, which the provider reads at its cache-read price: when the context gets full, and just before the cache expires when you step away, so your next message carries the summary instead of paying to write the whole session again. In our run of a 642k-token Opus 5.5 session, at Anthropic’s list prices, compacting 19 s before the cache expired cost $0.224, with 99.7% read from the cache, against $0.796 for Pi’s own compaction: 72% less. After an idle hour, compacting and the next message cost $0.53, against $3.21 (computed from the measured tokens) for that message once the cache had expired with plain Pi’s default 5-minute cache (84% less), or $5.14 if you ask for the 1-hour cache (90% less). Keeping the cache warm through a break stays off until you turn it on. The summarizer gets the tool output the model saw, past Pi’s usual 2,000-character cut, and the footer shows how long the cache stays warm and the price. What Pi doesn’t know about a model, it fills in from providers.dev.
 
 **My part.** It grew from Nico Bailon’s [pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction). I added:
 
 - Compacting early, when the context is full: at 90% of the window or a token cap you set, while a summary still fits. Pi waits for its last 16k tokens, too little room for a summary on a big model, so its own compaction runs at full price.
-- A fallback model, off by default: when the cache is cold, the summary would cost your session model’s full input price, so a model you pick (a cheaper one, or one on a login with quota to spare) writes it instead, and the session goes on with its own model. It steps in too when your model refuses the summary or can no longer hold the conversation.
 - Keeping the cache warm through a break, off by default, so your next message reads the session instead of paying to write it again: for as long as you choose, within a budget of about one cache miss. `/cache-keeper-stop` stops new refreshes in every window, and `/cache-keeper-warm` lets it warm a model again after two refreshes in a row missed the cache.
-- The footer: the countdown and what it means for cost, the cache lifetimes and the tier in use, what the last request asked for, the price, whether a subscription or an API key answered, and what went wrong, fitted to the terminal’s width. Through Provimux or CLIProxyAPI, it says what really answered, with its price and cache lifetimes.
+- The footer: the countdown and what it means for cost, the cache lifetimes and the tier in use, what the last request asked for, the price, whether a subscription or an API key answered, and what went wrong, fitted to the terminal’s width. Through Provimux, it says what really answered, with its price and cache lifetimes.
 - Model data from providers.dev: cache lifetimes, input limits and prices, looked up at the providers.dev provider that each of Pi’s providers is, for 41 of Pi’s 42 API-key providers and 6 of its 7 subscription logins.
-- `/cache-keeper-settings`: a menu for the eight settings, and settings per session over the defaults.
+- `/cache-keeper-settings`: a menu for the seven settings, and settings per session over the defaults.
 
-**Stack:** TypeScript, as a Pi extension, with no runtime dependencies. Needs Pi 1.6.0 or newer.
+**Stack:** TypeScript, as a Pi extension, with no runtime dependencies. Needs Pi 1.8.0 or newer.
 
 **Install**, then run `/reload` in Pi:
 

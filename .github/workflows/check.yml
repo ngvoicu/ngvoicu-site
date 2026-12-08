@@ -1,0 +1,28 @@
+# Read-only check on every push and pull request: verify markdown twins, llms.txt,
+# and retired terms/links. Publishes nothing, holds no secrets, and runs on GitHub
+# only (on the NAS mirror github.server_url is not https://github.com).
+name: check
+
+on: [push, pull_request]
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  check:
+    if: github.server_url == 'https://github.com'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check markdown versions and llms.txt
+        run: python3 scripts/markdown.py --check
+      - name: Check retired terms and doc links
+        run: bash scripts/terms.sh

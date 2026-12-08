@@ -71,7 +71,7 @@ Provimux has support plans of its own: [Provimux support](https://provimux.provi
 - Pi’s own compaction: $0.796. Measured.
 - With pi-cache-keeper: $0.224. Measured. 72% less, with 99.7% read from the cache.
 
-Measured with pi-cache-keeper 0.11.1 on 30 November 2026. The $3.21 is the same rewrite’s tokens at the 5-minute write price ($5 per million instead of $8), not counting any refreshes Pi’s own idle warming sends in its first 30 minutes. The setup, the raw usage and the arithmetic: [Measured by us](https://github.com/ngvoicu/pi-cache-keeper/blob/main/docs/live-tests.md#measured-by-us).
+Measured with pi-cache-keeper 0.11.1 on 30 November 2026. The $3.21 is the same rewrite’s tokens at the 5-minute write price ($5 per million instead of $8), not counting any refreshes Pi’s own idle warming sends in its first 30 minutes. The setup, the raw usage and the arithmetic: [Measured by us](https://github.com/ngvoicu/pi-cache-keeper/blob/main/docs/reference.md#measured-costs).
 
 ### My open-source work
 
@@ -79,7 +79,7 @@ The tools I set up, and where the workshop’s numbers come from.
 
 - [providers.dev](https://providers.dev)
 
-  It measures how long a prompt cache really lives, per endpoint, model and route, and shows that beside what the provider documents. [The measurements](https://providers.dev/evidence/#cache)
+  It measures how long a prompt cache really lives, per endpoint, model and route, and shows that beside what the provider documents. [The measurements](https://providers.dev/evidence/#cache) · [Prompt cache calculator](https://providers.dev/calculator/)
 
 - [pi-cache-keeper](https://pi-cache-keeper.providers.dev)
 

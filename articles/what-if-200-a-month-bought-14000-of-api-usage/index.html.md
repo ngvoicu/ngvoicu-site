@@ -4,7 +4,7 @@ description: "Why AI subscriptions should become API plans: one monthly balance,
 canonical: https://ngvoicu.dev/articles/what-if-200-a-month-bought-14000-of-api-usage/
 author: Gabriel Voicu
 published: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-10
 ---
 
 # What If $200 a Month Bought $14,000 of API Usage?
@@ -46,6 +46,8 @@ For developer tools, I want one way to connect: an API key. I create it, add it 
 OpenAI already lets participating apps draw from an eligible plan’s allowance through [Sign in with ChatGPT](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites). For Go, Plus and Pro, I can see what each app uses and give it a weekly cap. I’d like the same controls for API keys, with public prices so I know what each request costs.
 
 Anthropic takes a different approach. It [doesn’t let third-party developers offer Claude.ai sign-in in their own apps](https://code.claude.com/docs/en/legal-and-compliance#authentication-and-credential-use) and directs them to API keys instead. Those apps can use the Claude API credits, but that still leaves me with a separate allowance for Claude Code.
+
+On 9 December 2026, [Google opened a pilot](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) that lets eligible personal AI Ultra subscribers sign into Pi, Oh My Pi and other approved coding tools through 9 January 2027. Those tools share a monthly allowance separate from Antigravity and from the Gemini API credits subscribers can claim. I want that choice of tools without another balance to keep track of.
 
 [OAuth](https://www.rfc-editor.org/rfc/rfc6749.html) could draw from the same balance too. I’d rather have a key: one credential type for every tool.
 
